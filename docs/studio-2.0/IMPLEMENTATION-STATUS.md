@@ -32,13 +32,14 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 - Stagingprojektet `jrfijnmejdnzgarglans` fick migreringen utan SQL-fel. En separat kontroll visade sju `studio_`-tabeller, RLS på samtliga, båda centrala RPC-funktionerna och `studio_live_sessions` i Realtime-publiceringen. Inga produktionstabeller ändrades.
 - Supabase Auth har nu Preview-grenens fasta URL som Site URL och tre tillåtna redirect-URL:er: den fasta grenadressen, den tidigare deploymentadressen och localhost för utveckling.
 - Anonym gästinloggning är aktiverad endast i staging efter föreläsarens uttryckliga bekräftelse.
-- Vercel har Preview-grenspecifika, icke hemliga variabler för Supabase URL samt aktiverade moln- och liveflaggor. De två nycklarna är ännu inte inlagda.
+- Vercel har nu de fem nödvändiga variabelnamnen enbart för Preview-grenen `studio-2/cloud-live-export`. `NEXT_PUBLIC_SUPABASE_URL` har kontrollerats mot stagingprojektets URL. Variablernas hemliga värden har inte lästs. En bred Preview-dubblett av service-nyckeln togs bort efter föreläsarens bekräftelse.
+- Supabases nya `sb_publishable_` och `sb_secret_` värden fungerar enligt Supabases dokumentation med `createClient` även när appens befintliga miljövariabelnamn slutar på `ANON_KEY` respektive `SERVICE_ROLE_KEY`. Faktisk anslutning återstår att verifiera i Preview.
 - Publiksnapshoten filtrerar nu bort dolda/reserverade bilder och projekterar enbart avsedda fält. Testet kontrollerar att manus och extra intern metadata inte exponeras.
 - Ändring av enbart presentationens titel utlöser nu autosparning, även när sceninnehållet är oförändrat.
 
 ## Inte verifierat ännu
 
-- Supabase-stagingdatabasen är skapad, men Preview saknar fortfarande de två nyckelvariablerna. Därför är inte inloggning, molnsparning, konflikt mellan två datorer, livesynk eller publikåtkomst genomtestade.
+- Inloggning, molnsparning, konflikt mellan två datorer, livesynk och publikåtkomst är ännu inte genomtestade. En ny Preview-deployment med de nyligen tillagda variablerna krävs först.
 - Ingen produktionsdatabas eller produktionsdeployment har ändrats.
 - PPTX har paketverifierats men inte öppnats visuellt i Microsoft PowerPoint. SVG-läget kan skilja sig mellan Office-versioner.
 - Nya Studio-scener stöder fyra objektstyper. Övriga 19 mallar, avancerad animationskatalog, återanvändning av befintlig Stage-adapter, media, publicering, inspelning och Min studentresa-överföring återstår.
@@ -48,12 +49,12 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 
 1. `Presenter Studio 2` är separat från produktion och har fått `0004_studio_core.sql`. Kör inte gamla migrationer på nytt.
 2. E-postinloggning, anonym gästinloggning och de nödvändiga redirect-URL:erna är aktiva endast i staging.
-3. Lägg själv `NEXT_PUBLIC_SUPABASE_ANON_KEY` och `SUPABASE_SERVICE_ROLE_KEY` i Vercel, endast för Preview-grenen `studio-2/cloud-live-export`. Service roll-nyckeln får aldrig vara publik; agenten läser inga nycklar. Övriga tre variabler är redan satta för grenen.
+3. `NEXT_PUBLIC_SUPABASE_ANON_KEY` och `SUPABASE_SERVICE_ROLE_KEY` finns nu enbart på Preview-grenen `studio-2/cloud-live-export`. Service-nyckeln är server-only; agenten läser inga nyckelvärden. Övriga tre variabler finns på samma gren.
 4. Skapa en ny Preview-deployment så att variablerna bakas in. Kör verkliga tester med två konton och två enheter, inklusive negativ åtkomstkontroll, innan produktionsinställningar ändras.
 
 ## Preview och granskning
 
-- Gren: `studio-2/cloud-live-export`, senast testad commit `7982b85`.
+- Gren: `studio-2/cloud-live-export`, senast byggd commit före nyckelkoppling `915de93`.
 - Draft-PR: https://github.com/joakimcao11/presentervlabs/pull/1
 - Vercel Preview, fast grenadress: https://presentervlabs-git-studio-2-cloud-li-84d825-joakimcaos-projects.vercel.app/studio-cloud
 - PR ska förbli draft tills acceptanskriterierna är testade.
