@@ -40,7 +40,7 @@ create table public.studio_join_attempts (
  user_id uuid primary key references auth.users(id) on delete cascade,
  window_start timestamptz not null default now(), attempts integer not null default 0 check(attempts>=0)
 );
--- Fail closed until RLS-POLICIES.sql is reviewed and applied.
+-- Fail closed while grants and row policies below are applied in this transaction.
 alter table public.studio_projects enable row level security;
 alter table public.studio_versions enable row level security;
 alter table public.studio_publications enable row level security;
@@ -50,12 +50,9 @@ alter table public.studio_live_members enable row level security;
 alter table public.studio_join_attempts enable row level security;
 revoke all on public.studio_projects,public.studio_versions,public.studio_publications,public.studio_assets,public.studio_live_sessions,public.studio_live_members,public.studio_join_attempts from anon,authenticated;
 grant all on public.studio_projects,public.studio_versions,public.studio_publications,public.studio_assets,public.studio_live_sessions,public.studio_live_members,public.studio_join_attempts to service_role;
-commit;
-
--- STAGING ONLY; apply after DATABASE-SCHEMA.sql. All writes via verified server routes
+-- STAGING ONLY; schema and policies are installed together. All writes via verified server routes
 -- using service role server-side with explicit ownership and input validation.
 -- No broad client INSERT/UPDATE/DELETE grants; server role bypasses RLS, so route checks are mandatory.
-begin;
 grant select on public.studio_projects,public.studio_versions,public.studio_assets,public.studio_live_sessions to authenticated;
 create policy studio_project_read on public.studio_projects for select to authenticated using (owner_id=(select auth.uid()));
 create policy studio_version_read on public.studio_versions for select to authenticated using (exists(select 1 from public.studio_projects p where p.id=project_id and p.owner_id=(select auth.uid())));
@@ -77,12 +74,10 @@ do $$ begin
    alter publication supabase_realtime add table public.studio_live_sessions;
  end if;
 end $$;
-commit;
 -- Before production: audit existing storage.objects/realtime.messages policies and revoke any broad policies
 -- affecting studio assets/channels. Legacy sessions and audience_questions require their own reviewed migration.
 
 -- Optional server-only functions, after schema. Server must verify actual caller and validate JSON against schema.
-begin;
 create function public.studio_save_project(pid uuid, caller uuid, expected_revision bigint, new_title text, new_draft jsonb)
 returns bigint language plpgsql security invoker set search_path='' as $$
 declare next_revision bigint;
