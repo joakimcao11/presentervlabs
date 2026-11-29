@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cut",
+    "durationMs": 0,
+    "easing": "ease-in-out",
+    "fallback": "cut"
+  },
+  {
+    "id": "fade",
+    "durationMs": 350,
+    "easing": "ease-in-out",
+    "fallback": "cut"
+  },
+  {
+    "id": "slide-left",
+    "durationMs": 450,
+    "easing": "ease-in-out",
+    "fallback": "cut"
+  },
+  {
+    "id": "slide-right",
+    "durationMs": 450,
+    "easing": "ease-in-out",
+    "fallback": "cut"
+  },
+  {
+    "id": "zoom",
+    "durationMs": 500,
+    "easing": "ease-in-out",
+    "fallback": "fade"
+  },
+  {
+    "id": "pan",
+    "durationMs": 550,
+    "easing": "ease-in-out",
+    "fallback": "fade"
+  },
+  {
+    "id": "morph",
+    "durationMs": 650,
+    "easing": "ease-in-out",
+    "fallback": "crossfade"
+  },
+  {
+    "id": "crossfade",
+    "durationMs": 400,
+    "easing": "ease-in-out",
+    "fallback": "cut"
+  }
+]

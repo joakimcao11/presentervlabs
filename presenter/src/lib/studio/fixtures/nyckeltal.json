@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-nyckeltal",
+  "title": "Illustrativt deltagande",
+  "templateId": "nyckeltal",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Illustrativt deltagande",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 120,
+      "y": 260,
+      "w": 1350,
+      "h": 250,
+      "visible": false,
+      "text": "24 av 30",
+      "fill": "accent",
+      "fontSize": 160
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 130,
+      "y": 610,
+      "w": 1300,
+      "h": 100,
+      "visible": false,
+      "text": "Fiktiva värden för demo, inte undersökningsresultat",
+      "fill": "muted",
+      "fontSize": 32
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa 24 av 30",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Fiktiva värden för demo, inte undersökningsresultat",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Förklara nämnare och begränsningar."
+    }
+  ],
+  "notes": "Förklara nämnare och begränsningar.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

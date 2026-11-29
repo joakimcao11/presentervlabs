@@ -1,0 +1,12 @@
+# Arkitektur för befintlig Next.js-app
+Next.js App Router (behåll faktisk router), server actions eller route handlers med auth-verifiering; klientkomponenter för editor, Stage och preview. Dela renderer mellan editor, publik, read, export och review. Använd befintlig framer-motion/Three.js/PptxGenJS där lämpligt. Skapa `repositories/` med `load`, `create`, `save(expectedRevision)`, `publish`, `restore` och `list`. Betrodd repo-MDX importeras till registrerade former; cloud-data valideras på server och klient. Inga filskrivningar till deploymentens källträd. Lokal desktopadaper kan fortsätta använda fs, webben Supabase.
+
+**MVP datamodell:** studio_projects (privat utkast JSON med revision), studio_versions (privata snapshots), studio_publications (sanerad offentlig snapshot, versionslåst), studio_assets (ägda filer), studio_live_sessions (publik state + host), studio_live_members (session-scoped deltagare). Polls och session_events i separat etapp. En framtida normaliserad objektmodell eller CRDT kan införas efter uppmätta behov; gör inte dubbla konkurrerande datakällor.
+
+**Auth:** verifiera server-side `getUser`, inte enbart lokalt sessionobjekt. Supabase Auth Google/e-post, anonim auth för publik endast om konfigurerad; sessionmedlemskap skapas server-side efter join/rate limit. RLS är skydd även vid direkt API-anrop. Publikationer och live payload får inte innehålla privata notes, opublicerade källor, privata assets, interna Codex-instruktioner. Signerade URLs via behörighetskontrollerad endpoint; kopiera godkända assets till separat publiceringsyta med TTL/återkallelse.
+
+**Lagring:** autosave debounce 600–1000ms, per projekt en in-flight request, CAS expectedRevision, ack rev, lokal IndexedDB backup. Konflikt → visa jämförelse/duplicera utkast; ingen tyst merge. Offline cache bara ägarens utkast på betrodd enhet, rensa på logout om valt. Versioner immutabla; restore skapar ny revision. Publicerade snapshots förändras aldrig vid redigering.
+
+**Realtime:** auktoritativ DB state, per session monotont seq, privata kanaler eller RLS-skyddade postgres_changes. Broadcast efter commit är optimering; återanslutning alltid snapshot. Publikens interaktioner separata. Se livekontrakt.
+
+**Deploy:** befintligt Vercel-projekt, separat preview med egen staging Supabase. Env per scope, migrations backup/rollback, test auth callback, storage, build och runtime. Inga privata nycklar i Next public env. Stora exports kör client-side eller avgränsad jobbkörning med progress, inte ospecificerat långt serverless-anrop.

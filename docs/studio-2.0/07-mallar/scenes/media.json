@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-media",
+  "title": "En student berättar",
+  "templateId": "media",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "En student berättar",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "media",
+      "kind": "media",
+      "x": 100,
+      "y": 230,
+      "w": 890,
+      "h": 500,
+      "visible": false,
+      "data": {
+        "placeholder": true,
+        "instruction": "Välj egen licensierad fil"
+      },
+      "fill": "surface"
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 1050,
+      "y": 300,
+      "w": 450,
+      "h": 270,
+      "visible": false,
+      "text": "Reflektion: vilka villkor framträder?",
+      "fill": "text",
+      "fontSize": 36
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa media",
+      "patches": [
+        {
+          "objectId": "media",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "media",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Reflektion: vilka villkor framträder?",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ingen mediafil medföljer; använd egen och texta."
+    }
+  ],
+  "notes": "Ingen mediafil medföljer; använd egen och texta.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

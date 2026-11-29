@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-citat",
+  "title": "En illustrativ studentröst",
+  "templateId": "citat",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 120,
+      "y": 150,
+      "w": 1360,
+      "h": 190,
+      "visible": true,
+      "text": "En illustrativ studentröst",
+      "fill": "text",
+      "fontSize": 80
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 120,
+      "y": 390,
+      "w": 1300,
+      "h": 150,
+      "visible": false,
+      "text": "”Jag visste inte vem jag skulle fråga.”",
+      "fill": "accent",
+      "fontSize": 52
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 120,
+      "y": 620,
+      "w": 1300,
+      "h": 100,
+      "visible": false,
+      "text": "Fiktivt exempel – inte en intervju",
+      "fill": "muted",
+      "fontSize": 34
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa ”Jag visste inte vem jag skulle fråga.”",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Fiktivt exempel – inte en intervju",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Diskutera hur tröskeln till stöd uppstår."
+    }
+  ],
+  "notes": "Diskutera hur tröskeln till stöd uppstår.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}
