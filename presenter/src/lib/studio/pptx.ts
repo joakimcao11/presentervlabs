@@ -50,7 +50,7 @@ function addVisual(slide: PptxGenJS.Slide, scene: StudioScene) {
   slide.addImage({ data: `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`, x: 0, y: 0, w: W, h: H });
 }
 
-export async function studioPptx(draft: StudioDraft, mode: ExportMode): Promise<Buffer> {
+export async function studioPptx(draft: StudioDraft, mode: ExportMode, includeNotes = false): Promise<Buffer> {
   const pptx = new PptxGenJS();
   pptx.layout = "LAYOUT_WIDE";
   pptx.author = "Vägledarlabbet Presentation Studio";
@@ -61,7 +61,7 @@ export async function studioPptx(draft: StudioDraft, mode: ExportMode): Promise<
       const slide = pptx.addSlide();
       if (mode === "visual") addVisual(slide, state);
       else addNative(slide, state);
-      slide.addNotes(scene.notes);
+      if (includeNotes && scene.notes) slide.addNotes(scene.notes);
     }
   }
   const output = await pptx.write({ outputType: "nodebuffer" });

@@ -19,13 +19,13 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 - Lokal återställningskopia vid nätfel eller konflikt. Konflikt ger HTTP 409 och kräver aktivt val före eventuell överskrivning.
 - 17 fungerande pedagogiska scenmallar från paketet, scenrendering, manus och klickstyrd visning. Nya klicktankar kan läggas till i redigeraren.
 - Livesession med fryst presentationsversion, sexsiffrig kod, privat föreläsarvy med manus och QR, publikvy med Realtime samt autentiserad polling som reserv. Felaktiga kodförsök begränsas per användare.
-- PPTX-export i tre lägen: redigerbara native objekt, ett bildblad per klicksteg samt SVG-baserat visuellt läge. Office-filerna skapas från sparad molnversion.
+- PPTX-export i tre lägen: redigerbara native objekt, ett bildblad per klicksteg samt SVG-baserat visuellt läge. Office-filerna skapas från sparad molnversion. Föreläsarmanus är ett aktivt tillval och utelämnas som standard.
 
 ## Verifierat lokalt
 
 - `npm run build` passerade efter Studio-integrationen.
 - Riktad ESLint för nya filer passerade.
-- `npm run test:studio` validerade 17 mallar, deterministiska klicksteg och Office ZIP/XML för alla tre PPTX-lägen.
+- `npm run test:studio` validerade 17 mallar, deterministiska klicksteg, publikpayload utan interna fält samt Office ZIP/XML för alla tre PPTX-lägen inklusive manus av/på.
 - `npm run check:mdx` och `npm run test:bibliotek` passerade; 22 befintliga bibliotekstester är gröna.
 - Lokal webbläsargranskning visade Studio-inloggningssidan och fungerande länk från det gamla biblioteket.
 - Vercel Preview för `7982b85` blev READY efter att Vercels tracing root och Turbopacks rot skilts åt. `/` och `/studio-cloud` gav HTTP 200; `/api/studio/projects` gav avsiktligt HTTP 503 med funktionsflaggan av.

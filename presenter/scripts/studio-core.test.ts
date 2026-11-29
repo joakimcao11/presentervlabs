@@ -36,12 +36,18 @@ async function main() {
     const slides = Object.keys(archive.files).filter(path => /^ppt\/slides\/slide\d+\.xml$/.test(path));
     assert.equal(slides.length, mode === "steps" ? 2 : 1, `${mode} slide count`);
     assert.ok(archive.file("ppt/presentation.xml"), `${mode} is a PPTX package`);
+    const notesXml = await Promise.all(Object.keys(archive.files).filter(path => /^ppt\/notesSlides\/notesSlide\d+\.xml$/.test(path)).map(path => archive.file(path)!.async("string")));
+    assert.doesNotMatch(notesXml.join(""), /Föreläsarmanus|Säg detta/, "speaker notes are excluded by default");
     if (mode === "editable") {
       const xml = await archive.file(slides[0])!.async("string");
       assert.match(xml, /Test/);
       assert.match(xml, /Klicksteg/);
     }
   }
+  const withNotes = await JSZip.loadAsync(await studioPptx(draft, "editable", true));
+  const notesPath = Object.keys(withNotes.files).find(path => /^ppt\/notesSlides\/notesSlide\d+\.xml$/.test(path));
+  assert.ok(notesPath, "optional speaker notes are included");
+  assert.match(await withNotes.file(notesPath)!.async("string"), /Föreläsarmanus/);
   console.log("Studio model, 17 fixtures, click state and 3 PPTX packages: OK");
 }
 main().catch(error => { console.error(error); process.exitCode = 1; });
