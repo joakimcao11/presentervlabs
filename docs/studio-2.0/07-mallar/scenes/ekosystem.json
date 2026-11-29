@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-ekosystem",
+  "title": "Stöd runt studenten",
+  "templateId": "ekosystem",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Stöd runt studenten",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "center",
+      "kind": "circle",
+      "x": 690,
+      "y": 350,
+      "w": 220,
+      "h": 220,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "center-label",
+      "kind": "text",
+      "x": 715,
+      "y": 425,
+      "w": 170,
+      "h": 80,
+      "visible": false,
+      "text": "Student",
+      "fill": "bg",
+      "fontSize": 36
+    },
+    {
+      "id": "edge0",
+      "kind": "line",
+      "x": 800,
+      "y": 230.0,
+      "w": 0.0,
+      "h": 230.0,
+      "visible": false,
+      "stroke": "line",
+      "data": {
+        "x1": 800,
+        "y1": 460,
+        "x2": 800.0,
+        "y2": 230.0
+      }
+    },
+    {
+      "id": "node0",
+      "kind": "circle",
+      "x": 724.0,
+      "y": 165.0,
+      "w": 152,
+      "h": 130,
+      "visible": false,
+      "fill": "surface"
+    },
+    {
+      "id": "label0",
+      "kind": "text",
+      "x": 688.0,
+      "y": 207.0,
+      "w": 224,
+      "h": 70,
+      "visible": false,
+      "text": "Undervisning",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "edge1",
+      "kind": "line",
+      "x": 800,
+      "y": 460,
+      "w": 490.0,
+      "h": 0.0,
+      "visible": false,
+      "stroke": "line",
+      "data": {
+        "x1": 800,
+        "y1": 460,
+        "x2": 1290.0,
+        "y2": 460.0
+      }
+    },
+    {
+      "id": "node1",
+      "kind": "circle",
+      "x": 1214.0,
+      "y": 395.0,
+      "w": 152,
+      "h": 130,
+      "visible": false,
+      "fill": "surface"
+    },
+    {
+      "id": "label1",
+      "kind": "text",
+      "x": 1178.0,
+      "y": 437.0,
+      "w": 224,
+      "h": 70,
+      "visible": false,
+      "text": "Kurskamrater",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "edge2",
+      "kind": "line",
+      "x": 800,
+      "y": 460,
+      "w": 0.0,
+      "h": 230.0,
+      "visible": false,
+      "stroke": "line",
+      "data": {
+        "x1": 800,
+        "y1": 460,
+        "x2": 800.0,
+        "y2": 690.0
+      }
+    },
+    {
+      "id": "node2",
+      "kind": "circle",
+      "x": 724.0,
+      "y": 625.0,
+      "w": 152,
+      "h": 130,
+      "visible": false,
+      "fill": "surface"
+    },
+    {
+      "id": "label2",
+      "kind": "text",
+      "x": 688.0,
+      "y": 667.0,
+      "w": 224,
+      "h": 70,
+      "visible": false,
+      "text": "Vägledning",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "edge3",
+      "kind": "line",
+      "x": 310.0,
+      "y": 460,
+      "w": 490.0,
+      "h": 0.0,
+      "visible": false,
+      "stroke": "line",
+      "data": {
+        "x1": 800,
+        "y1": 460,
+        "x2": 310.0,
+        "y2": 460.0
+      }
+    },
+    {
+      "id": "node3",
+      "kind": "circle",
+      "x": 234.0,
+      "y": 395.0,
+      "w": 152,
+      "h": 130,
+      "visible": false,
+      "fill": "surface"
+    },
+    {
+      "id": "label3",
+      "kind": "text",
+      "x": 198.0,
+      "y": 437.0,
+      "w": 224,
+      "h": 70,
+      "visible": false,
+      "text": "Programledning",
+      "fill": "text",
+      "fontSize": 28
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa center, Student",
+      "patches": [
+        {
+          "objectId": "center",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "center-label",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "center",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "center-label",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa edge0, node0, Undervisning",
+      "patches": [
+        {
+          "objectId": "edge0",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "node0",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "label0",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "edge0",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "node0",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "label0",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 120,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-3",
+      "label": "Visa edge1, node1, Kurskamrater",
+      "patches": [
+        {
+          "objectId": "edge1",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "node1",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "label1",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "edge1",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "node1",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "label1",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 120,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-4",
+      "label": "Visa edge2, node2, Vägledning",
+      "patches": [
+        {
+          "objectId": "edge2",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "node2",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "label2",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "edge2",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "node2",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "label2",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 120,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-5",
+      "label": "Visa edge3, node3, Programledning",
+      "patches": [
+        {
+          "objectId": "edge3",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "node3",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "label3",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "edge3",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "node3",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "label3",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 120,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Synliggör institutionella villkor."
+    }
+  ],
+  "notes": "Synliggör institutionella villkor.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-tidslinje",
+  "title": "Från mottagning till examen",
+  "templateId": "tidslinje",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Från mottagning till examen",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "track",
+      "kind": "path",
+      "x": 100,
+      "y": 265,
+      "w": 1380,
+      "h": 420,
+      "visible": false,
+      "path": "M10 185 C250 185 400 185 1370 185",
+      "stroke": "accent"
+    },
+    {
+      "id": "p0",
+      "kind": "circle",
+      "x": 92.0,
+      "y": 432,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t0",
+      "kind": "text",
+      "x": 30,
+      "y": 486,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "Studiestart",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p1",
+      "kind": "circle",
+      "x": 542.0,
+      "y": 432,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t1",
+      "kind": "text",
+      "x": 450.0,
+      "y": 486,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "fördjupning",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p2",
+      "kind": "circle",
+      "x": 992.0,
+      "y": 432,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t2",
+      "kind": "text",
+      "x": 900.0,
+      "y": 486,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "Vägval",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p3",
+      "kind": "circle",
+      "x": 1442.0,
+      "y": 432,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t3",
+      "kind": "text",
+      "x": 1350.0,
+      "y": 486,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "arbetsliv",
+      "fill": "text",
+      "fontSize": 28
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa track",
+      "patches": [
+        {
+          "objectId": "track",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "track",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa p0, Studiestart",
+      "patches": [
+        {
+          "objectId": "p0",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t0",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p0",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t0",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-3",
+      "label": "Visa p1, fördjupning",
+      "patches": [
+        {
+          "objectId": "p1",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t1",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p1",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t1",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-4",
+      "label": "Visa p2, Vägval",
+      "patches": [
+        {
+          "objectId": "p2",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t2",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p2",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t2",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-5",
+      "label": "Visa p3, arbetsliv",
+      "patches": [
+        {
+          "objectId": "p3",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t3",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p3",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t3",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Visa milstolpar utan att föreskriva en enda väg."
+    }
+  ],
+  "notes": "Visa milstolpar utan att föreskriva en enda väg.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

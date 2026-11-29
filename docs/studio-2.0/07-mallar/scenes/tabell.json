@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-tabell",
+  "title": "Två sätt att söka stöd",
+  "templateId": "tabell",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Två sätt att söka stöd",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "table",
+      "kind": "table",
+      "x": 100,
+      "y": 260,
+      "w": 1400,
+      "h": 470,
+      "visible": false,
+      "data": {
+        "headers": [
+          "Stödform",
+          "När den kan passa"
+        ],
+        "rows": [
+          [
+            "Individuellt samtal",
+            "Personliga frågor"
+          ],
+          [
+            "Studiegrupp",
+            "Gemensam övning"
+          ]
+        ]
+      },
+      "fill": "text"
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa table",
+      "patches": [
+        {
+          "objectId": "table",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "table",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Båda kan vara relevanta beroende på behov."
+    }
+  ],
+  "notes": "Båda kan vara relevanta beroende på behov.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

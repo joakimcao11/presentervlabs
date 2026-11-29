@@ -1,0 +1,202 @@
+[
+  {
+    "id": "vagledarlabbet",
+    "name": "Vägledarlabbet",
+    "roles": {
+      "bg": "#F7F4EC",
+      "surface": "#E4EEE5",
+      "text": "#203A33",
+      "muted": "#50655D",
+      "accent": "#28634D",
+      "accent2": "#59769B",
+      "line": "#A3B5AB",
+      "alert": "#9A3038"
+    },
+    "font": {
+      "heading": "Georgia, serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "framtidskunskap",
+    "name": "Framtidskunskap",
+    "roles": {
+      "bg": "#EEF6F8",
+      "surface": "#D9EAF0",
+      "text": "#163D4D",
+      "muted": "#48616D",
+      "accent": "#14687A",
+      "accent2": "#315D96",
+      "line": "#ABC3CC",
+      "alert": "#9D303C"
+    },
+    "font": {
+      "heading": "system-ui, sans-serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "akademisk",
+    "name": "Akademisk",
+    "roles": {
+      "bg": "#FFFFFF",
+      "surface": "#F1F0E9",
+      "text": "#222C43",
+      "muted": "#566173",
+      "accent": "#334C75",
+      "accent2": "#946A25",
+      "line": "#BCC3CE",
+      "alert": "#9C2F3A"
+    },
+    "font": {
+      "heading": "Georgia, serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "klassisk",
+    "name": "Klassisk ljus",
+    "roles": {
+      "bg": "#F8FAFC",
+      "surface": "#E6EBF2",
+      "text": "#172033",
+      "muted": "#536074",
+      "accent": "#315EAE",
+      "accent2": "#347569",
+      "line": "#B7C4D1",
+      "alert": "#A23434"
+    },
+    "font": {
+      "heading": "system-ui, sans-serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "mork",
+    "name": "Mörk scen",
+    "roles": {
+      "bg": "#121A27",
+      "surface": "#243143",
+      "text": "#F2F5FA",
+      "muted": "#B6C6D8",
+      "accent": "#8DC3FA",
+      "accent2": "#A4DBB9",
+      "line": "#506176",
+      "alert": "#FF9B9B"
+    },
+    "font": {
+      "heading": "system-ui, sans-serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "nordisk",
+    "name": "Nordisk minimalism",
+    "roles": {
+      "bg": "#F1EEE7",
+      "surface": "#E4E6DD",
+      "text": "#313E37",
+      "muted": "#57635A",
+      "accent": "#426956",
+      "accent2": "#7A6348",
+      "line": "#B4BBAF",
+      "alert": "#923A3C"
+    },
+    "font": {
+      "heading": "system-ui, sans-serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "editorial",
+    "name": "Editorial",
+    "roles": {
+      "bg": "#F7EBDD",
+      "surface": "#EADCCB",
+      "text": "#44322C",
+      "muted": "#67544B",
+      "accent": "#9C4F34",
+      "accent2": "#5F6B84",
+      "line": "#BFAF9D",
+      "alert": "#972C34"
+    },
+    "font": {
+      "heading": "Georgia, serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  },
+  {
+    "id": "workshop",
+    "name": "Workshop",
+    "roles": {
+      "bg": "#F3F0FA",
+      "surface": "#E6DFF2",
+      "text": "#382B54",
+      "muted": "#625573",
+      "accent": "#6348A0",
+      "accent2": "#23706C",
+      "line": "#B9AFCD",
+      "alert": "#A23252"
+    },
+    "font": {
+      "heading": "system-ui, sans-serif",
+      "body": "system-ui, sans-serif"
+    },
+    "scale": {
+      "title": 72,
+      "heading": 54,
+      "body": 36,
+      "label": 26,
+      "source": 18
+    }
+  }
+]

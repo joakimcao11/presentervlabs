@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-stapel",
+  "title": "Fiktiva önskemål om stöd",
+  "templateId": "stapel",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Fiktiva önskemål om stöd",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "chart",
+      "kind": "chart",
+      "x": 130,
+      "y": 240,
+      "w": 1340,
+      "h": 500,
+      "visible": false,
+      "data": {
+        "type": "stapel",
+        "values": [
+          12,
+          9,
+          7,
+          5
+        ],
+        "labels": [
+          "Studieteknik",
+          "Tillhörighet",
+          "Vägval",
+          "Arbetsliv"
+        ],
+        "illustrative": true
+      },
+      "fill": "accent"
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 130,
+      "y": 770,
+      "w": 1340,
+      "h": 80,
+      "visible": false,
+      "text": "Illustrativt exempel – inga empiriska data",
+      "fill": "muted",
+      "fontSize": 28
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa chart",
+      "patches": [
+        {
+          "objectId": "chart",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "chart",
+          "effect": "bar-grow",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Illustrativt exempel – inga empiriska data",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Demodata; visa inte som forskning."
+    }
+  ],
+  "notes": "Demodata; visa inte som forskning.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

@@ -681,6 +681,7 @@ export function LibraryHome({ decks, initialLibrary, initialScope, readOnly, tod
           )}
         </div>
         <span className={styles.topSpacer} />
+        <a href="/studio-cloud" className={styles.primary}>Studio 2.0 · moln</a>
         {!readOnly ? (
           <button type="button" className={styles.primary} onClick={() => setDialog("new")}>
             Ny föreläsning

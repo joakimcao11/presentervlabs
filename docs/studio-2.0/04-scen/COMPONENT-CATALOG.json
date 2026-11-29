@@ -1,0 +1,362 @@
+[
+  {
+    "id": "titel",
+    "name": "Titelbild",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/titel.json",
+    "purpose": "Sätt ramen för föreläsningen.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "kapitel",
+    "name": "Kapitelavdelare",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/kapitel.json",
+    "purpose": "Markera att fokus skiftar.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "fraga",
+    "name": "Stor fråga",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/fraga.json",
+    "purpose": "Ställ frågan innan du visar perspektiven.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "citat",
+    "name": "Citat",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/citat.json",
+    "purpose": "Diskutera hur tröskeln till stöd uppstår.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "studentberattelse",
+    "name": "Studentberättelse",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/studentberattelse.json",
+    "purpose": "Fiktiv student; undvik att tolka erfarenheten som generell.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "dialog",
+    "name": "Dialog och chatt",
+    "category": "Berättelse",
+    "fixture": "07-mallar/scenes/dialog.json",
+    "purpose": "Visa frågan före svaret.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "venn",
+    "name": "Venn-diagram",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/venn.json",
+    "purpose": "Överlappet är en illustrativ modell, inte empiriskt mått.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "hjul",
+    "name": "Pedagogiskt hjul",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/hjul.json",
+    "purpose": "Bygg perspektiv stegvis; diskutera samband.",
+    "clickCount": 7,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "ekosystem",
+    "name": "Ekosystem",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/ekosystem.json",
+    "purpose": "Synliggör institutionella villkor.",
+    "clickCount": 5,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "natverk",
+    "name": "Nätverksmodell",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/natverk.json",
+    "purpose": "Relationer ger olika sorters stöd.",
+    "clickCount": 5,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "pyramid",
+    "name": "Pyramid",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/pyramid.json",
+    "purpose": "Illustrativ nivåmodell, ingen universell hierarki.",
+    "clickCount": 4,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "orsak",
+    "name": "Orsak–konsekvens",
+    "category": "Modeller",
+    "fixture": "07-mallar/scenes/orsak.json",
+    "purpose": "Resonera om flera möjliga orsaker.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "tidslinje",
+    "name": "Tidslinje",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/tidslinje.json",
+    "purpose": "Visa milstolpar utan att föreskriva en enda väg.",
+    "clickCount": 5,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "journey",
+    "name": "Journey Map",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/journey.json",
+    "purpose": "Illustrativ resa med både med- och motgång.",
+    "clickCount": 6,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "spiral",
+    "name": "Spiralmodell",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/spiral.json",
+    "purpose": "En spiral visar hur erfarenhet kan byggas på.",
+    "clickCount": 5,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "matris",
+    "name": "Progressionsmatris",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/matris.json",
+    "purpose": "Diskutera skillnader mellan faser.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "trappa",
+    "name": "Trappmodell",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/trappa.json",
+    "purpose": "Ingen fast trappa för alla studenter.",
+    "clickCount": 5,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "arshjul",
+    "name": "Årshjul",
+    "category": "Progression",
+    "fixture": "07-mallar/scenes/arshjul.json",
+    "purpose": "Koppla insats till tidpunkt och behov.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "nyckeltal",
+    "name": "Nyckeltal",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/nyckeltal.json",
+    "purpose": "Förklara nämnare och begränsningar.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "stapel",
+    "name": "Stapeldiagram",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/stapel.json",
+    "purpose": "Demodata; visa inte som forskning.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "linje",
+    "name": "Linjediagram",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/linje.json",
+    "purpose": "Förklara att kurvan är illustrativ.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "radar",
+    "name": "Radardiagram",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/radar.json",
+    "purpose": "Inga diagnostiska slutsatser från skattningen.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "tabell",
+    "name": "Jämförelsetabell",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/tabell.json",
+    "purpose": "Båda kan vara relevanta beroende på behov.",
+    "clickCount": 1,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "forskning",
+    "name": "Forskningsreferens",
+    "category": "Data",
+    "fixture": "07-mallar/scenes/forskning.json",
+    "purpose": "Lägg till verklig verifierad referens före föreläsning.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "dilemma",
+    "name": "Dilemma",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/dilemma.json",
+    "purpose": "Låt publiken formulera egna perspektiv.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "reflektion",
+    "name": "Reflektionsfråga",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/reflektion.json",
+    "purpose": "Ge tyst reflektionstid; frivilligt delande.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "varderingskort",
+    "name": "Värderingskort",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/varderingskort.json",
+    "purpose": "Ingen rangordning är rätt för alla.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "beslut",
+    "name": "Beslutsvägar",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/beslut.json",
+    "purpose": "Undvik att göra ett beslut åt studenten.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "scenario",
+    "name": "Scenario",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/scenario.json",
+    "purpose": "Diskutera både individ och organisation.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "kompetens",
+    "name": "Kompetenskartläggning",
+    "category": "Reflektion",
+    "fixture": "07-mallar/scenes/kompetens.json",
+    "purpose": "Hämta konkreta erfarenheter och belägg.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "ai-demo",
+    "name": "AI-demonstration",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/ai-demo.json",
+    "purpose": "Markera svaret som konstruerat; granska tillsammans.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "media",
+    "name": "Video och ljud",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/media.json",
+    "purpose": "Ingen mediafil medföljer; använd egen och texta.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "ovning",
+    "name": "Interaktiv övning",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/ovning.json",
+    "purpose": "Offlinealternativ: skriv på papper.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "handlingsplan",
+    "name": "Handlingsplan",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/handlingsplan.json",
+    "purpose": "Följ upp, ompröva och justera.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "oversikt",
+    "name": "Kunskapsöversikt",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/oversikt.json",
+    "purpose": "Länka till relevanta fördjupningar.",
+    "clickCount": 3,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  },
+  {
+    "id": "avslut",
+    "name": "Avslutningsbild",
+    "category": "Handling",
+    "fixture": "07-mallar/scenes/avslut.json",
+    "purpose": "Återknyt till inledningen och nästa handling.",
+    "clickCount": 2,
+    "status": "fixture / renderer integration required",
+    "exportFallback": "native objects where supported; render unsupported model/interactive object as image"
+  }
+]

@@ -1,0 +1,406 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Studio scene v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "templateId",
+    "themeId",
+    "width",
+    "height",
+    "objects",
+    "steps",
+    "notes",
+    "visibility",
+    "transition"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "templateId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "themeId": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+    },
+    "width": {
+      "const": 1600
+    },
+    "height": {
+      "const": 900
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "x",
+          "y",
+          "w",
+          "h",
+          "visible"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+          },
+          "kind": {
+            "enum": [
+              "text",
+              "rect",
+              "circle",
+              "line",
+              "path",
+              "image",
+              "chart",
+              "table",
+              "model",
+              "media",
+              "activity"
+            ]
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "w": {
+            "type": "number",
+            "minimum": 0
+          },
+          "h": {
+            "type": "number",
+            "minimum": 0
+          },
+          "text": {
+            "type": "string"
+          },
+          "fill": {
+            "enum": [
+              "bg",
+              "surface",
+              "text",
+              "muted",
+              "accent",
+              "accent2",
+              "line",
+              "alert"
+            ]
+          },
+          "stroke": {
+            "enum": [
+              "bg",
+              "surface",
+              "text",
+              "muted",
+              "accent",
+              "accent2",
+              "line",
+              "alert"
+            ]
+          },
+          "fontSize": {
+            "type": "number",
+            "minimum": 8,
+            "maximum": 220
+          },
+          "opacity": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "rotation": {
+            "type": "number"
+          },
+          "morphId": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+          },
+          "assetId": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+          },
+          "data": {
+            "type": "object"
+          },
+          "path": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "maxItems": 500
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "patches",
+          "animations",
+          "notes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+          },
+          "label": {
+            "type": "string"
+          },
+          "patches": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "objectId",
+                "set"
+              ],
+              "properties": {
+                "objectId": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+                },
+                "set": {
+                  "type": "object",
+                  "minProperties": 1,
+                  "properties": {
+                    "x": {
+                      "type": "number"
+                    },
+                    "y": {
+                      "type": "number"
+                    },
+                    "w": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "h": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "text": {
+                      "type": "string"
+                    },
+                    "fill": {
+                      "enum": [
+                        "bg",
+                        "surface",
+                        "text",
+                        "muted",
+                        "accent",
+                        "accent2",
+                        "line",
+                        "alert"
+                      ]
+                    },
+                    "stroke": {
+                      "enum": [
+                        "bg",
+                        "surface",
+                        "text",
+                        "muted",
+                        "accent",
+                        "accent2",
+                        "line",
+                        "alert"
+                      ]
+                    },
+                    "fontSize": {
+                      "type": "number",
+                      "minimum": 8,
+                      "maximum": 220
+                    },
+                    "opacity": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "visible": {
+                      "type": "boolean"
+                    },
+                    "rotation": {
+                      "type": "number"
+                    },
+                    "morphId": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+                    },
+                    "assetId": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+                    },
+                    "data": {
+                      "type": "object"
+                    },
+                    "path": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "animations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "objectId",
+                "effect",
+                "durationMs",
+                "delayMs",
+                "trigger",
+                "easing"
+              ],
+              "properties": {
+                "objectId": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,99}$"
+                },
+                "effect": {
+                  "enum": [
+                    "fade-in",
+                    "fade-out",
+                    "word-reveal",
+                    "line-reveal",
+                    "typewriter",
+                    "highlight",
+                    "underline-draw",
+                    "strike-draw",
+                    "word-replace",
+                    "word-assemble",
+                    "slide-left",
+                    "slide-right",
+                    "slide-up",
+                    "slide-down",
+                    "scale-in",
+                    "scale-out",
+                    "rotate-in",
+                    "move",
+                    "resize",
+                    "color-shift",
+                    "dim",
+                    "focus",
+                    "mask-wipe",
+                    "image-pan",
+                    "line-draw",
+                    "arrow-draw",
+                    "node-reveal",
+                    "edge-reveal",
+                    "counter",
+                    "bar-grow",
+                    "curve-draw",
+                    "radar-grow",
+                    "slice-reveal",
+                    "path-follow",
+                    "merge",
+                    "split",
+                    "morph",
+                    "camera-zoom",
+                    "camera-pan",
+                    "crossfade"
+                  ]
+                },
+                "durationMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 15000
+                },
+                "delayMs": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 15000
+                },
+                "trigger": {
+                  "enum": [
+                    "on-click",
+                    "with-previous",
+                    "after-previous"
+                  ]
+                },
+                "easing": {
+                  "enum": [
+                    "linear",
+                    "ease",
+                    "ease-in",
+                    "ease-out",
+                    "ease-in-out"
+                  ]
+                },
+                "direction": {
+                  "enum": [
+                    "left",
+                    "right",
+                    "up",
+                    "down",
+                    "none"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "maxItems": 100
+    },
+    "notes": {
+      "type": "string"
+    },
+    "visibility": {
+      "enum": [
+        "visible",
+        "hidden",
+        "reserve"
+      ]
+    },
+    "transition": {
+      "enum": [
+        "cut",
+        "fade",
+        "slide-left",
+        "slide-right",
+        "zoom",
+        "pan",
+        "morph",
+        "crossfade"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

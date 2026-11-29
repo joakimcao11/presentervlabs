@@ -1,0 +1,528 @@
+[
+  {
+    "id": "fade-in",
+    "targets": [
+      "text",
+      "object"
+    ],
+    "property": "opacity",
+    "interpolation": "0→1",
+    "durationMs": 300,
+    "easing": "ease-out",
+    "reducedMotion": "show",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "fade-out",
+    "targets": [
+      "text",
+      "object"
+    ],
+    "property": "opacity",
+    "interpolation": "1→0",
+    "durationMs": 300,
+    "easing": "ease-in",
+    "reducedMotion": "hide",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "word-reveal",
+    "targets": [
+      "text"
+    ],
+    "property": "word mask",
+    "interpolation": "0→all words",
+    "durationMs": 650,
+    "easing": "ease-out",
+    "reducedMotion": "all words visible",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "line-reveal",
+    "targets": [
+      "text"
+    ],
+    "property": "line mask",
+    "interpolation": "0→all lines",
+    "durationMs": 500,
+    "easing": "ease-out",
+    "reducedMotion": "all lines visible",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "typewriter",
+    "targets": [
+      "text"
+    ],
+    "property": "character count",
+    "interpolation": "0→length",
+    "durationMs": 850,
+    "easing": "linear",
+    "reducedMotion": "full text",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "highlight",
+    "targets": [
+      "text"
+    ],
+    "property": "highlight fill",
+    "interpolation": "transparent→accent",
+    "durationMs": 350,
+    "easing": "ease-out",
+    "reducedMotion": "highlighted",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "underline-draw",
+    "targets": [
+      "text"
+    ],
+    "property": "line progress",
+    "interpolation": "0→1",
+    "durationMs": 450,
+    "easing": "ease-out",
+    "reducedMotion": "full underline",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "strike-draw",
+    "targets": [
+      "text"
+    ],
+    "property": "line progress",
+    "interpolation": "0→1",
+    "durationMs": 400,
+    "easing": "ease-out",
+    "reducedMotion": "full strike",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "word-replace",
+    "targets": [
+      "text"
+    ],
+    "property": "old/new text",
+    "interpolation": "old→new",
+    "durationMs": 350,
+    "easing": "ease-in-out",
+    "reducedMotion": "new text",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "word-assemble",
+    "targets": [
+      "text"
+    ],
+    "property": "positions",
+    "interpolation": "scattered→line",
+    "durationMs": 650,
+    "easing": "ease-in-out",
+    "reducedMotion": "aligned words",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "slide-left",
+    "targets": [
+      "object"
+    ],
+    "property": "translateX",
+    "interpolation": "+80→0",
+    "durationMs": 420,
+    "easing": "ease-out",
+    "reducedMotion": "final position",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "slide-right",
+    "targets": [
+      "object"
+    ],
+    "property": "translateX",
+    "interpolation": "-80→0",
+    "durationMs": 420,
+    "easing": "ease-out",
+    "reducedMotion": "final position",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "slide-up",
+    "targets": [
+      "object"
+    ],
+    "property": "translateY",
+    "interpolation": "+60→0",
+    "durationMs": 420,
+    "easing": "ease-out",
+    "reducedMotion": "final position",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "slide-down",
+    "targets": [
+      "object"
+    ],
+    "property": "translateY",
+    "interpolation": "-60→0",
+    "durationMs": 420,
+    "easing": "ease-out",
+    "reducedMotion": "final position",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "scale-in",
+    "targets": [
+      "object"
+    ],
+    "property": "scale",
+    "interpolation": "0.85→1",
+    "durationMs": 400,
+    "easing": "ease-out",
+    "reducedMotion": "scale 1",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "scale-out",
+    "targets": [
+      "object"
+    ],
+    "property": "scale",
+    "interpolation": "1→0.85",
+    "durationMs": 350,
+    "easing": "ease-in",
+    "reducedMotion": "target scale",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "rotate-in",
+    "targets": [
+      "object"
+    ],
+    "property": "rotation",
+    "interpolation": "-12→0",
+    "durationMs": 450,
+    "easing": "ease-out",
+    "reducedMotion": "target rotation",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "move",
+    "targets": [
+      "object"
+    ],
+    "property": "x/y",
+    "interpolation": "old→new",
+    "durationMs": 550,
+    "easing": "ease-in-out",
+    "reducedMotion": "target coordinates",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "resize",
+    "targets": [
+      "object"
+    ],
+    "property": "width/height",
+    "interpolation": "old→new",
+    "durationMs": 500,
+    "easing": "ease-in-out",
+    "reducedMotion": "target size",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "color-shift",
+    "targets": [
+      "object"
+    ],
+    "property": "fill/stroke",
+    "interpolation": "old→new",
+    "durationMs": 400,
+    "easing": "ease-in-out",
+    "reducedMotion": "target color",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "dim",
+    "targets": [
+      "object"
+    ],
+    "property": "opacity",
+    "interpolation": "1→0.35",
+    "durationMs": 300,
+    "easing": "ease-out",
+    "reducedMotion": "dimmed",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "focus",
+    "targets": [
+      "object"
+    ],
+    "property": "opacity/scale",
+    "interpolation": "0.35→1",
+    "durationMs": 350,
+    "easing": "ease-out",
+    "reducedMotion": "focused",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "mask-wipe",
+    "targets": [
+      "object"
+    ],
+    "property": "clip path",
+    "interpolation": "closed→open",
+    "durationMs": 500,
+    "easing": "ease-in-out",
+    "reducedMotion": "fully visible",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "image-pan",
+    "targets": [
+      "image"
+    ],
+    "property": "object position",
+    "interpolation": "old→new",
+    "durationMs": 800,
+    "easing": "ease-in-out",
+    "reducedMotion": "target crop",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "line-draw",
+    "targets": [
+      "path",
+      "line"
+    ],
+    "property": "stroke dashoffset",
+    "interpolation": "length→0",
+    "durationMs": 650,
+    "easing": "ease-out",
+    "reducedMotion": "full line",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "arrow-draw",
+    "targets": [
+      "path",
+      "line"
+    ],
+    "property": "path + marker",
+    "interpolation": "0→1",
+    "durationMs": 650,
+    "easing": "ease-out",
+    "reducedMotion": "full arrow",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "node-reveal",
+    "targets": [
+      "model"
+    ],
+    "property": "node opacity",
+    "interpolation": "0→1",
+    "durationMs": 300,
+    "easing": "ease-out",
+    "reducedMotion": "node visible",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "edge-reveal",
+    "targets": [
+      "model"
+    ],
+    "property": "edge progress",
+    "interpolation": "0→1",
+    "durationMs": 400,
+    "easing": "ease-out",
+    "reducedMotion": "edge visible",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "counter",
+    "targets": [
+      "chart",
+      "text"
+    ],
+    "property": "number",
+    "interpolation": "old→new",
+    "durationMs": 800,
+    "easing": "ease-out",
+    "reducedMotion": "target value",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "bar-grow",
+    "targets": [
+      "chart"
+    ],
+    "property": "bar length",
+    "interpolation": "0→value",
+    "durationMs": 600,
+    "easing": "ease-out",
+    "reducedMotion": "target bar",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "curve-draw",
+    "targets": [
+      "chart"
+    ],
+    "property": "path length",
+    "interpolation": "0→1",
+    "durationMs": 750,
+    "easing": "ease-out",
+    "reducedMotion": "complete curve",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "radar-grow",
+    "targets": [
+      "chart"
+    ],
+    "property": "radial values",
+    "interpolation": "0→values",
+    "durationMs": 650,
+    "easing": "ease-out",
+    "reducedMotion": "target polygon",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "slice-reveal",
+    "targets": [
+      "chart"
+    ],
+    "property": "arc angle",
+    "interpolation": "0→angle",
+    "durationMs": 600,
+    "easing": "ease-out",
+    "reducedMotion": "complete sector",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "path-follow",
+    "targets": [
+      "object"
+    ],
+    "property": "position on path",
+    "interpolation": "0→1",
+    "durationMs": 850,
+    "easing": "ease-in-out",
+    "reducedMotion": "end point",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "merge",
+    "targets": [
+      "object"
+    ],
+    "property": "positions/opacity",
+    "interpolation": "many→one",
+    "durationMs": 700,
+    "easing": "ease-in-out",
+    "reducedMotion": "merged target",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "split",
+    "targets": [
+      "object"
+    ],
+    "property": "positions/opacity",
+    "interpolation": "one→many",
+    "durationMs": 700,
+    "easing": "ease-in-out",
+    "reducedMotion": "separated targets",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "morph",
+    "targets": [
+      "object"
+    ],
+    "property": "compatible properties",
+    "interpolation": "old→new",
+    "durationMs": 650,
+    "easing": "ease-in-out",
+    "reducedMotion": "target state",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "camera-zoom",
+    "targets": [
+      "scene"
+    ],
+    "property": "viewport scale",
+    "interpolation": "old→new",
+    "durationMs": 700,
+    "easing": "ease-in-out",
+    "reducedMotion": "target viewport",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "camera-pan",
+    "targets": [
+      "scene"
+    ],
+    "property": "viewport center",
+    "interpolation": "old→new",
+    "durationMs": 650,
+    "easing": "ease-in-out",
+    "reducedMotion": "target viewport",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  },
+  {
+    "id": "crossfade",
+    "targets": [
+      "scene",
+      "object"
+    ],
+    "property": "opacity pair",
+    "interpolation": "old→new",
+    "durationMs": 400,
+    "easing": "ease-in-out",
+    "reducedMotion": "new state",
+    "trigger": "on-click",
+    "implementationStatus": "specification"
+  }
+]
