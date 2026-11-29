@@ -1,7 +1,7 @@
 import { randomBytes, createHash } from "node:crypto";
 import { NextResponse } from "next/server";
 import { problem, requireStudioUser } from "@/lib/studio/http";
-import { validateDraft, type StudioDraft } from "@/lib/studio/model";
+import { audienceDraft, validateDraft, type StudioDraft } from "@/lib/studio/model";
 import { studioAdminClient, studioLiveEnabled } from "@/lib/studio/supabase";
 
 export async function GET(request: Request) {
@@ -38,7 +38,7 @@ export async function POST(request: Request) {
   const draft = project.draft as StudioDraft;
   const first = draft.slides.find(slide => slide.visibility === "visible");
   if (!first) return problem("Presentationens alla bilder är dolda.");
-  const publicSnapshot: StudioDraft = { schemaVersion: 1, slides: draft.slides.map(slide => ({ ...slide, notes: "", steps: slide.steps.map(step => ({ ...step, notes: "" })) })) };
+  const publicSnapshot = audienceDraft(draft);
   const digest = createHash("sha256").update(randomBytes(32)).digest("hex");
   const { data: publication, error: publicationError } = await admin.from("studio_publications")
     .insert({ project_id: project.id, version_id: version.id, public_snapshot: publicSnapshot, token_digest: digest, expires_at: new Date(Date.now() + 2 * 3600000).toISOString() })

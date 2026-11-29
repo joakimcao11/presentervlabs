@@ -31,12 +31,15 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 - Vercel Preview för `7982b85` blev READY efter att Vercels tracing root och Turbopacks rot skilts åt. `/` och `/studio-cloud` gav HTTP 200; `/api/studio/projects` gav avsiktligt HTTP 503 med funktionsflaggan av.
 - Stagingprojektet `jrfijnmejdnzgarglans` fick migreringen utan SQL-fel. En separat kontroll visade sju `studio_`-tabeller, RLS på samtliga, båda centrala RPC-funktionerna och `studio_live_sessions` i Realtime-publiceringen. Inga produktionstabeller ändrades.
 - Supabase Auth har nu Preview-grenens fasta URL som Site URL och tre tillåtna redirect-URL:er: den fasta grenadressen, den tidigare deploymentadressen och localhost för utveckling.
+- Anonym gästinloggning är aktiverad endast i staging efter föreläsarens uttryckliga bekräftelse.
 - Vercel har Preview-grenspecifika, icke hemliga variabler för Supabase URL samt aktiverade moln- och liveflaggor. De två nycklarna är ännu inte inlagda.
+- Publiksnapshoten filtrerar nu bort dolda/reserverade bilder och projekterar enbart avsedda fält. Testet kontrollerar att manus och extra intern metadata inte exponeras.
+- Ändring av enbart presentationens titel utlöser nu autosparning, även när sceninnehållet är oförändrat.
 
 ## Inte verifierat ännu
 
 - Supabase-stagingdatabasen är skapad, men Preview saknar fortfarande de två nyckelvariablerna. Därför är inte inloggning, molnsparning, konflikt mellan två datorer, livesynk eller publikåtkomst genomtestade.
-- Anonym gästinloggning i staging är ännu avstängd. Ingen produktionsdatabas eller produktionsdeployment har ändrats.
+- Ingen produktionsdatabas eller produktionsdeployment har ändrats.
 - PPTX har paketverifierats men inte öppnats visuellt i Microsoft PowerPoint. SVG-läget kan skilja sig mellan Office-versioner.
 - Nya Studio-scener stöder fyra objektstyper. Övriga 19 mallar, avancerad animationskatalog, återanvändning av befintlig Stage-adapter, media, publicering, inspelning och Min studentresa-överföring återstår.
 - Mobil layout, prestanda och tillgänglighet behöver full flödestestning med stagingdata.
@@ -44,7 +47,7 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 ## Externa inställningar för Preview
 
 1. `Presenter Studio 2` är separat från produktion och har fått `0004_studio_core.sql`. Kör inte gamla migrationer på nytt.
-2. E-postinloggning och de nödvändiga redirect-URL:erna är aktiva. Aktivera anonym gästinloggning i staging efter särskild bekräftelse för QR-publiken.
+2. E-postinloggning, anonym gästinloggning och de nödvändiga redirect-URL:erna är aktiva endast i staging.
 3. Lägg själv `NEXT_PUBLIC_SUPABASE_ANON_KEY` och `SUPABASE_SERVICE_ROLE_KEY` i Vercel, endast för Preview-grenen `studio-2/cloud-live-export`. Service roll-nyckeln får aldrig vara publik; agenten läser inga nycklar. Övriga tre variabler är redan satta för grenen.
 4. Skapa en ny Preview-deployment så att variablerna bakas in. Kör verkliga tester med två konton och två enheter, inklusive negativ åtkomstkontroll, innan produktionsinställningar ändras.
 

@@ -78,7 +78,7 @@ export default function StudioEditor() {
   }, [save]);
 
   function update(next: StudioDraft, title = titleRef.current) {
-    draftRef.current = next; titleRef.current = title; dirtyRef.current = true; setDraft(next); setStatus("Ändringar väntar på sparning");
+    draftRef.current = next; titleRef.current = title; dirtyRef.current = true; setDraft({ ...next }); setStatus("Ändringar väntar på sparning");
     try { localStorage.setItem(key, JSON.stringify({ revision: revisionRef.current, draft: next, title })); } catch { setError("Lokal backup kunde inte skrivas. Spara manuellt."); }
   }
   function updateScene(change: (scene: StudioScene) => StudioScene) {

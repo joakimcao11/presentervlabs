@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import JSZip from "jszip";
-import { newScene, sceneAtStep, validateDraft, type StudioDraft } from "../src/lib/studio/model";
+import { audienceDraft, newScene, sceneAtStep, validateDraft, type StudioDraft } from "../src/lib/studio/model";
 import { studioTemplates } from "../src/lib/studio/templates";
 import { studioPptx } from "../src/lib/studio/pptx";
 
@@ -19,6 +19,17 @@ async function main() {
   assert.equal(sceneAtStep(scene, 0).objects.find(item => item.id === "later")?.visible, false);
   assert.equal(sceneAtStep(scene, 1).objects.find(item => item.id === "later")?.visible, true);
   assert.equal(scene.objects.find(item => item.id === "later")?.visible, false, "rendering may not mutate source");
+  const hidden = { ...newScene("Internt material"), id: "slide_hidden", visibility: "hidden" as const, notes: "Dolt manus" };
+  const publicInput = { schemaVersion: 1 as const, slides: [
+    { ...scene, internalInstruction: "Får inte skickas", objects: [{ ...scene.objects[0], internalData: "Privat" }, ...scene.objects.slice(1)] },
+    hidden,
+  ] };
+  assert.ok(validateDraft(publicInput));
+  const published = audienceDraft(publicInput);
+  assert.equal(published.slides.length, 1);
+  assert.equal(published.slides[0].notes, "");
+  assert.equal(published.slides[0].steps[0].notes, "");
+  assert.doesNotMatch(JSON.stringify(published), /Får inte skickas|Privat|Internt material|Föreläsarmanus|Säg detta/);
   for (const mode of ["editable", "steps", "visual"] as const) {
     const buffer = await studioPptx(draft, mode);
     const archive = await JSZip.loadAsync(buffer);

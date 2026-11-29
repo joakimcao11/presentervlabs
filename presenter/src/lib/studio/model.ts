@@ -52,6 +52,34 @@ export function validateDraft(value: unknown): value is StudioDraft {
   return true;
 }
 
+export function audienceDraft(draft: StudioDraft): StudioDraft {
+  return {
+    schemaVersion: 1,
+    slides: draft.slides.filter(scene => scene.visibility === "visible").map(scene => ({
+      schemaVersion: 1,
+      id: scene.id,
+      title: scene.title,
+      templateId: scene.templateId,
+      themeId: scene.themeId,
+      width: 1600,
+      height: 900,
+      objects: scene.objects.map(({ id, kind, x, y, w, h, visible, text, fill, stroke, fontSize }) =>
+        ({ id, kind, x, y, w, h, visible, text, fill, stroke, fontSize })),
+      steps: scene.steps.map(step => ({
+        id: step.id,
+        label: step.label,
+        patches: step.patches.map(patch => ({ objectId: patch.objectId, set: { ...patch.set } })),
+        animations: step.animations.map(({ objectId, effect, durationMs, delayMs, trigger, easing }) =>
+          ({ objectId, effect, durationMs, delayMs, trigger, easing })),
+        notes: "",
+      })),
+      notes: "",
+      visibility: "visible",
+      transition: scene.transition,
+    })),
+  };
+}
+
 export function sceneAtStep(scene: StudioScene, count: number): StudioScene {
   const objects = scene.objects.map(object => ({ ...object }));
   for (const step of scene.steps.slice(0, Math.max(0, Math.min(count, scene.steps.length)))) for (const patch of step.patches) {
