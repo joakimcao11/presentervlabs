@@ -33,13 +33,18 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 - Supabase Auth har nu Preview-grenens fasta URL som Site URL och tre tillåtna redirect-URL:er: den fasta grenadressen, den tidigare deploymentadressen och localhost för utveckling.
 - Anonym gästinloggning är aktiverad endast i staging efter föreläsarens uttryckliga bekräftelse.
 - Vercel har nu de fem nödvändiga variabelnamnen enbart för Preview-grenen `studio-2/cloud-live-export`. `NEXT_PUBLIC_SUPABASE_URL` har kontrollerats mot stagingprojektets URL. Variablernas hemliga värden har inte lästs. En bred Preview-dubblett av service-nyckeln togs bort efter föreläsarens bekräftelse.
-- Supabases nya `sb_publishable_` och `sb_secret_` värden fungerar enligt Supabases dokumentation med `createClient` även när appens befintliga miljövariabelnamn slutar på `ANON_KEY` respektive `SERVICE_ROLE_KEY`. Faktisk anslutning återstår att verifiera i Preview.
+- Supabases nya `sb_publishable_` och `sb_secret_` värden fungerar enligt Supabases dokumentation med `createClient` även när appens befintliga miljövariabelnamn slutar på `ANON_KEY` respektive `SERVICE_ROLE_KEY`. Preview har verifierat både anonym Auth och serverns databasåtkomst vid ett avsiktligt felaktigt försök att ansluta till livekod.
 - Publiksnapshoten filtrerar nu bort dolda/reserverade bilder och projekterar enbart avsedda fält. Testet kontrollerar att manus och extra intern metadata inte exponeras.
 - Ändring av enbart presentationens titel utlöser nu autosparning, även när sceninnehållet är oförändrat.
+- Vercel Preview `dpl_7vD5g9xk4kyqXaY1nomnScTMAHMi` är READY med grenens miljövariabler. `/studio-cloud` laddas utan konfigurationsfel. Ett felaktigt livekodsförsök visade korrekt felmeddelande och registrerades i stagingtabellen `studio_join_attempts`.
+- Den 13 december 2026 var Supabase-staging pausat på grund av gränsen två aktiva gratisprojekt. Efter föreläsarens uttryckliga begäran pausades `supabase-rose-lighthouse` och `Presenter Studio 2` återaktiverades. Dashboarden visade därefter `Healthy`. Preview bekräftade att inloggningslänken skickades till föreläsarens valda adress; föreläsaren har bekräftat att inloggningen fungerar.
+- `npm run test:studio` och `npx tsc --noEmit` passerade igen den 13 december 2026.
+- Lösenordsinloggning har lagts till i Studio 2.0 med Supabase Auth. En inloggad användare kan välja eller byta lösenord; en utloggad användare kan begära en återställningslänk. Lösenordet hanteras i webbläsaren av Supabase Auth och ska skrivas in av användaren själv. TypeScript, riktad ESLint och Studio-tester passerade efter ändringen.
 
 ## Inte verifierat ännu
 
-- Inloggning, molnsparning, konflikt mellan två datorer, livesynk och publikåtkomst är ännu inte genomtestade. En ny Preview-deployment med de nyligen tillagda variablerna krävs först.
+- Molnsparning, konflikt mellan två datorer, livesynk och publikåtkomst är ännu inte genomtestade i en inloggad Preview-session. E-postlänk har skickats och föreläsaren har bekräftat inloggningen, men testagentens separata webbläsarsession är ännu inte inloggad.
+- Lösenordsflödet behöver byggas i Preview och provas av kontoinnehavaren genom att själv välja lösenord och logga in på nytt. En ny mejllänk begränsades tillfälligt av Supabases mejlkvot; använd den redan inloggade sessionen eller vänta tills kvoten återställs.
 - Ingen produktionsdatabas eller produktionsdeployment har ändrats.
 - PPTX har paketverifierats men inte öppnats visuellt i Microsoft PowerPoint. SVG-läget kan skilja sig mellan Office-versioner.
 - Nya Studio-scener stöder fyra objektstyper. Övriga 19 mallar, avancerad animationskatalog, återanvändning av befintlig Stage-adapter, media, publicering, inspelning och Min studentresa-överföring återstår.
@@ -50,11 +55,11 @@ Arbetsgren: `studio-2/cloud-live-export` från `origin/main` (`3548ef0`).
 1. `Presenter Studio 2` är separat från produktion och har fått `0004_studio_core.sql`. Kör inte gamla migrationer på nytt.
 2. E-postinloggning, anonym gästinloggning och de nödvändiga redirect-URL:erna är aktiva endast i staging.
 3. `NEXT_PUBLIC_SUPABASE_ANON_KEY` och `SUPABASE_SERVICE_ROLE_KEY` finns nu enbart på Preview-grenen `studio-2/cloud-live-export`. Service-nyckeln är server-only; agenten läser inga nyckelvärden. Övriga tre variabler finns på samma gren.
-4. Skapa en ny Preview-deployment så att variablerna bakas in. Kör verkliga tester med två konton och två enheter, inklusive negativ åtkomstkontroll, innan produktionsinställningar ändras.
+4. Preview är ombyggd med grenens variabler. Kör verkliga tester med två konton och två enheter, inklusive negativ åtkomstkontroll, innan produktionsinställningar ändras. Stagingprojektet måste hållas aktivt för dessa tester; `supabase-rose-lighthouse` är pausat enligt föreläsarens begäran.
 
 ## Preview och granskning
 
-- Gren: `studio-2/cloud-live-export`, senast byggd commit före nyckelkoppling `915de93`.
+- Gren: `studio-2/cloud-live-export`, senaste verifierade Preview-deployment byggdes från `54c2287`.
 - Draft-PR: https://github.com/joakimcao11/presentervlabs/pull/1
 - Vercel Preview, fast grenadress: https://presentervlabs-git-studio-2-cloud-li-84d825-joakimcaos-projects.vercel.app/studio-cloud
 - PR ska förbli draft tills acceptanskriterierna är testade.
