@@ -1,0 +1,11 @@
+# Säkerhetsgrind
+- [ ] Staging schema och backup, granskad migration och rollback.
+- [ ] Alla nya tabeller RLS, inga broad anon grants; testa som anon, A, B, host, member, expired member.
+- [ ] Legacy sessions/audience_questions policies inventerade och säkrade.
+- [ ] Service role enbart server, verified caller från session, input/size/type validation, CAS.
+- [ ] Private buckets; audit befintliga permissiva storage policies; signed URL TTL, revoke publication access.
+- [ ] Session code rate-limit, membership TTL, brute-force och cross-session tests.
+- [ ] Public snapshot whitelist, no notes/private assets/reserves; no raw MDX/JS eval.
+- [ ] CSRF/origin policy för cookie-auth mutations, CSP, safe file paths, escapes, CSV injection.
+- [ ] Ingen persondata i loggar; retention, anonymisering och delete/export.
+- [ ] Preview env separated, no prod secrets in repo, no deploy without approval.

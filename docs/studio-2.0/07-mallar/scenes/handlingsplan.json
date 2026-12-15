@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-handlingsplan",
+  "title": "Från tanke till handling",
+  "templateId": "handlingsplan",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Från tanke till handling",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 100,
+      "y": 260,
+      "w": 1400,
+      "h": 160,
+      "visible": false,
+      "text": "Vad ska jag göra och när?",
+      "fill": "accent",
+      "fontSize": 48
+    },
+    {
+      "id": "activity",
+      "kind": "activity",
+      "x": 100,
+      "y": 465,
+      "w": 1400,
+      "h": 230,
+      "visible": false,
+      "data": {
+        "type": "handlingsplan",
+        "prompt": "Vilket stöd behöver jag?",
+        "offlineFallback": "Svara på papper eller muntligt."
+      },
+      "fill": "surface"
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa Vad ska jag göra och när?",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa activity",
+      "patches": [
+        {
+          "objectId": "activity",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "activity",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Följ upp, ompröva och justera."
+    }
+  ],
+  "notes": "Följ upp, ompröva och justera.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

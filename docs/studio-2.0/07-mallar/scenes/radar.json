@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-radar",
+  "title": "Självskattning som samtalsstart",
+  "templateId": "radar",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Självskattning som samtalsstart",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "chart",
+      "kind": "chart",
+      "x": 130,
+      "y": 240,
+      "w": 1340,
+      "h": 500,
+      "visible": false,
+      "data": {
+        "type": "radar",
+        "values": [
+          3,
+          4,
+          2,
+          3,
+          4,
+          3
+        ],
+        "labels": [
+          "Lärande",
+          "Tillhörighet",
+          "Struktur",
+          "Framtid",
+          "Stöd",
+          "Återhämtning"
+        ],
+        "illustrative": true
+      },
+      "fill": "accent"
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 130,
+      "y": 770,
+      "w": 1340,
+      "h": 80,
+      "visible": false,
+      "text": "Illustrativt exempel – inga empiriska data",
+      "fill": "muted",
+      "fontSize": 28
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa chart",
+      "patches": [
+        {
+          "objectId": "chart",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "chart",
+          "effect": "radar-grow",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Illustrativt exempel – inga empiriska data",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Inga diagnostiska slutsatser från skattningen."
+    }
+  ],
+  "notes": "Inga diagnostiska slutsatser från skattningen.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

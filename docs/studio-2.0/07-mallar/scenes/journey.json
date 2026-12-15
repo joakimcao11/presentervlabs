@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-journey",
+  "title": "En utbildningsresa är inte linjär",
+  "templateId": "journey",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "En utbildningsresa är inte linjär",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "track",
+      "kind": "path",
+      "x": 100,
+      "y": 265,
+      "w": 1380,
+      "h": 420,
+      "visible": false,
+      "path": "M10 275 C240 10 440 360 650 110 S1070 340 1370 90",
+      "stroke": "accent"
+    },
+    {
+      "id": "p0",
+      "kind": "circle",
+      "x": 92.0,
+      "y": 522,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t0",
+      "kind": "text",
+      "x": 30,
+      "y": 576,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "Första tentan",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p1",
+      "kind": "circle",
+      "x": 429.5,
+      "y": 372,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t1",
+      "kind": "text",
+      "x": 337.5,
+      "y": 426,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "tvivel",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p2",
+      "kind": "circle",
+      "x": 767.0,
+      "y": 532,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t2",
+      "kind": "text",
+      "x": 675.0,
+      "y": 586,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "Stöd",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p3",
+      "kind": "circle",
+      "x": 1104.5,
+      "y": 327,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t3",
+      "kind": "text",
+      "x": 1012.5,
+      "y": 381,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "omprövning",
+      "fill": "text",
+      "fontSize": 28
+    },
+    {
+      "id": "p4",
+      "kind": "circle",
+      "x": 1442.0,
+      "y": 472,
+      "w": 36,
+      "h": 36,
+      "visible": false,
+      "fill": "accent"
+    },
+    {
+      "id": "t4",
+      "kind": "text",
+      "x": 1350.0,
+      "y": 526,
+      "w": 200,
+      "h": 125,
+      "visible": false,
+      "text": "ny riktning",
+      "fill": "text",
+      "fontSize": 28
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa track",
+      "patches": [
+        {
+          "objectId": "track",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "track",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa p0, Första tentan",
+      "patches": [
+        {
+          "objectId": "p0",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t0",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p0",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t0",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-3",
+      "label": "Visa p1, tvivel",
+      "patches": [
+        {
+          "objectId": "p1",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t1",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p1",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t1",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-4",
+      "label": "Visa p2, Stöd",
+      "patches": [
+        {
+          "objectId": "p2",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t2",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p2",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t2",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-5",
+      "label": "Visa p3, omprövning",
+      "patches": [
+        {
+          "objectId": "p3",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t3",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p3",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t3",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-6",
+      "label": "Visa p4, ny riktning",
+      "patches": [
+        {
+          "objectId": "p4",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "t4",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "p4",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "t4",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Illustrativ resa med både med- och motgång."
+    }
+  ],
+  "notes": "Illustrativ resa med både med- och motgång.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

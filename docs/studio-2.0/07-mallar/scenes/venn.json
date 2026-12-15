@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-venn",
+  "title": "Akademisk och professionell identitet",
+  "templateId": "venn",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Akademisk och professionell identitet",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "left",
+      "kind": "circle",
+      "x": 250,
+      "y": 250,
+      "w": 620,
+      "h": 500,
+      "visible": false,
+      "fill": "accent",
+      "opacity": 0.36
+    },
+    {
+      "id": "right",
+      "kind": "circle",
+      "x": 730,
+      "y": 250,
+      "w": 620,
+      "h": 500,
+      "visible": false,
+      "fill": "accent2",
+      "opacity": 0.36
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 320,
+      "y": 410,
+      "w": 400,
+      "h": 170,
+      "visible": false,
+      "text": "Kunskap och lärande",
+      "fill": "text",
+      "fontSize": 38
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 890,
+      "y": 410,
+      "w": 400,
+      "h": 170,
+      "visible": false,
+      "text": "Yrkesroll och praktik",
+      "fill": "text",
+      "fontSize": 38
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa left, Kunskap och lärande",
+      "patches": [
+        {
+          "objectId": "left",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "left",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa right, Yrkesroll och praktik",
+      "patches": [
+        {
+          "objectId": "right",
+          "set": {
+            "visible": true
+          }
+        },
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "right",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        },
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 60,
+          "trigger": "with-previous",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Överlappet är en illustrativ modell, inte empiriskt mått."
+    }
+  ],
+  "notes": "Överlappet är en illustrativ modell, inte empiriskt mått.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

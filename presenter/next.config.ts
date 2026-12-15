@@ -30,9 +30,9 @@ const nextConfig: NextConfig = {
   // Adresser med avslutande snedstreck (/slug/las/) motsvarar mappar med index.html,
   // vilket varje statisk värd kan servera. Bara i exportbygget.
   ...(process.env.PRESENTER_PUBLIC === "1" ? { images: { unoptimized: true }, trailingSlash: true } : {}),
-  turbopack: {
-    root: projectRoot,
-  },
+  // Vercels Next-adapter äger tracing root. En explicit turbopack.root där
+  // ger en annan rot och får fontimporter att misslyckas i Preview.
+  ...(isVercel ? {} : { turbopack: { root: projectRoot } }),
   ...(isVercel ? {} : { outputFileTracingRoot: projectRoot }),
   // Håll serverless-funktionerna under Vercels 250 MB-gräns. Next spårade
   // in HELA public/bilder/** (bildbanken från alla presentationer, ~250 MB

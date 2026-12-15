@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-ovning",
+  "title": "Mitt nästa lilla steg",
+  "templateId": "ovning",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Mitt nästa lilla steg",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 100,
+      "y": 260,
+      "w": 1400,
+      "h": 160,
+      "visible": false,
+      "text": "Välj ett område du vill utforska",
+      "fill": "accent",
+      "fontSize": 48
+    },
+    {
+      "id": "activity",
+      "kind": "activity",
+      "x": 100,
+      "y": 465,
+      "w": 1400,
+      "h": 230,
+      "visible": false,
+      "data": {
+        "type": "ovning",
+        "prompt": "Skriv en handling du kan pröva",
+        "offlineFallback": "Svara på papper eller muntligt."
+      },
+      "fill": "surface"
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa Välj ett område du vill utforska",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa activity",
+      "patches": [
+        {
+          "objectId": "activity",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "activity",
+          "effect": "scale-in",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Offlinealternativ: skriv på papper."
+    }
+  ],
+  "notes": "Offlinealternativ: skriv på papper.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

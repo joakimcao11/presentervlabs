@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-kapitel",
+  "title": "Att bli student",
+  "templateId": "kapitel",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 120,
+      "y": 150,
+      "w": 1360,
+      "h": 190,
+      "visible": true,
+      "text": "Att bli student",
+      "fill": "text",
+      "fontSize": 80
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 120,
+      "y": 390,
+      "w": 1300,
+      "h": 150,
+      "visible": false,
+      "text": "Förväntningar och övergång",
+      "fill": "accent",
+      "fontSize": 52
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 120,
+      "y": 620,
+      "w": 1300,
+      "h": 100,
+      "visible": false,
+      "text": "Tillhörighet och akademiska vanor",
+      "fill": "muted",
+      "fontSize": 34
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa Förväntningar och övergång",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Tillhörighet och akademiska vanor",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Markera att fokus skiftar."
+    }
+  ],
+  "notes": "Markera att fokus skiftar.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

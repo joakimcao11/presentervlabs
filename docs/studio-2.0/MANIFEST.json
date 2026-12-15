@@ -1,0 +1,480 @@
+{
+  "version": "2.0",
+  "files": [
+    {
+      "path": "01-projekt/ACCEPTANCE-CRITERIA.md",
+      "bytes": 1783,
+      "sha256": "6120fba6a437d35d90a497d6fd2db8fa1d9f27d97516f27488df9168c3eced8b"
+    },
+    {
+      "path": "01-projekt/AGENTS-UPDATE.md",
+      "bytes": 1088,
+      "sha256": "4e221823137553ddec3e2d49a78694d9713ae45ceb7a6b53bee5461d3054eb02"
+    },
+    {
+      "path": "01-projekt/ROADMAP.md",
+      "bytes": 1060,
+      "sha256": "c1a4d1431f3fdd9413ebe37a58fca6a881f1f2c83190406466de4a8b5e89a309"
+    },
+    {
+      "path": "02-arkitektur/ARCHITECTURE.md",
+      "bytes": 2588,
+      "sha256": "360f4a0d97e0197ee509a7daf1e6cdc2773c486817a2414c45a40597a5bc2a92"
+    },
+    {
+      "path": "02-arkitektur/ATOMIC-OPERATIONS.sql",
+      "bytes": 1833,
+      "sha256": "0abec23a51c7430be115bd0b52123abbdd7b7ceeb0bfa8636d8918b6ef46ec13"
+    },
+    {
+      "path": "02-arkitektur/DATA-MIGRATION.md",
+      "bytes": 1210,
+      "sha256": "dab9587def033d137b0ba836b5daa4aeb08a8ca298c0397548369b167c6b302b"
+    },
+    {
+      "path": "02-arkitektur/DATABASE-SCHEMA.sql",
+      "bytes": 3565,
+      "sha256": "dcbb859a5ebe6124667ebd88b64867501cb8fa3d8f88b157165a4fab0021a1bc"
+    },
+    {
+      "path": "02-arkitektur/ENV-SETUP.md",
+      "bytes": 1090,
+      "sha256": "7e8c34439c927e3f8e901acd5789845fb5e445d8bcfe0685582854914c5364b2"
+    },
+    {
+      "path": "02-arkitektur/RLS-POLICIES.sql",
+      "bytes": 2685,
+      "sha256": "09c2e7f50725734893ec29f05ce8954880a7aa604d051e8a8438f774ededc73d"
+    },
+    {
+      "path": "03-design/DESIGN-SYSTEM.md",
+      "bytes": 879,
+      "sha256": "15ba6025842caf7266b180dbdc4c0f1a9c3b9365c18e4afc8a792fb3e3a2c79e"
+    },
+    {
+      "path": "03-design/INTERACTIVE-PROTOTYPE.html",
+      "bytes": 129869,
+      "sha256": "d47bf5db41bf3c0fcdf28b08d6cbb6d24258f6bcad22686c580381ffd044dd0b"
+    },
+    {
+      "path": "03-design/UI-UX-SPECIFICATION.md",
+      "bytes": 1029,
+      "sha256": "aa1890d2eafc09c5a42b11843dfd78839b100a88890cbd88b1b44af2f88b5f58"
+    },
+    {
+      "path": "03-design/referenser/01-library.png",
+      "bytes": 221401,
+      "sha256": "faa078dee7ba50706947779e0d3a0772e253a383e84b6b6627ab386dfc019214"
+    },
+    {
+      "path": "03-design/referenser/02-studio.png",
+      "bytes": 229560,
+      "sha256": "5cb5b748bd521dc6f24db691eb4a21ce9f35125c250cbe83e2a10f429ead423b"
+    },
+    {
+      "path": "03-design/referenser/03-animation.png",
+      "bytes": 235157,
+      "sha256": "2c28830f61479adc58a17c535a8c12475c147d063894129c97214611940b5fc7"
+    },
+    {
+      "path": "03-design/referenser/04-sort.png",
+      "bytes": 229768,
+      "sha256": "323f2002de60eec777a35170757c2e4f579b46cb8bc3dfc75db980e44ece8b07"
+    },
+    {
+      "path": "03-design/referenser/05-templates.png",
+      "bytes": 215497,
+      "sha256": "8f38e230fddf50d7490ed2859bbca7c71c134fe37bb90d0e71ba6e4d8d7c81a5"
+    },
+    {
+      "path": "03-design/referenser/06-presenter.png",
+      "bytes": 169219,
+      "sha256": "e773f012c1ea8926ca649c19c263192e07d75c11b8dda65fbb9749f48062cdb8"
+    },
+    {
+      "path": "03-design/referenser/07-live.png",
+      "bytes": 184612,
+      "sha256": "4f4eea2ebe614b6073fdca287d4c6e79a7893912e59605f6f37762225df44770"
+    },
+    {
+      "path": "03-design/referenser/08-audience.png",
+      "bytes": 159423,
+      "sha256": "d506b5597d4742b6f3f5b440123a36789cf119f9b654e69371eb56d7da9c7ea4"
+    },
+    {
+      "path": "03-design/referenser/09-export.png",
+      "bytes": 186224,
+      "sha256": "271e534be7c2a5771d6ed0a92d2cbcd3d18c4f209c4ab483ac80730bc8015a34"
+    },
+    {
+      "path": "03-design/referenser/10-share.png",
+      "bytes": 162162,
+      "sha256": "bdf7d76ff4059f366a15e1a256c2da4810187aecaec0b1013f44c6139d760b98"
+    },
+    {
+      "path": "03-design/referenser/11-media.png",
+      "bytes": 115546,
+      "sha256": "7ea6f1da6dfb3f188c76614330e7aad87134b8524f9cbf8870450f737d78f365"
+    },
+    {
+      "path": "03-design/referenser/12-versions.png",
+      "bytes": 120870,
+      "sha256": "62a0cfd2f9e9726c61d63c42c0292492a408bec8df55151d103e2c28858ea026"
+    },
+    {
+      "path": "04-scen/ANIMATION-CATALOG.json",
+      "bytes": 11809,
+      "sha256": "0e6637a8286011b4d3225a1fc43f1ac470fba063a21c533317c0596722afd177"
+    },
+    {
+      "path": "04-scen/ANIMATION-ENGINE.md",
+      "bytes": 2002,
+      "sha256": "d972923572b45eeacba68c8f0c4954307edea05d41732f449cbd33b83ca98817"
+    },
+    {
+      "path": "04-scen/COMPONENT-CATALOG.json",
+      "bytes": 13829,
+      "sha256": "ef30e27238d2ecbdc646f242cadd69b339505349ec41b7ffd2098ee3d1bf9332"
+    },
+    {
+      "path": "04-scen/TRANSITIONS.json",
+      "bytes": 834,
+      "sha256": "7740fc40ab4ecf3635f5dcc018d1645a87ecf5463706b067412533810a5bfb8b"
+    },
+    {
+      "path": "04-scen/scene.schema.json",
+      "bytes": 10243,
+      "sha256": "062d686e04970627fc1b222b845bf73528c2551de9c60a24a2124cc34e86218f"
+    },
+    {
+      "path": "05-live/AUDIENCE-INTERACTION.md",
+      "bytes": 1178,
+      "sha256": "33ffb14cbc4833e8dcca463143c64467b1431149e76cd85fd8a8b35fe6b643d9"
+    },
+    {
+      "path": "05-live/LIVE-PROTOCOL.md",
+      "bytes": 1948,
+      "sha256": "6e82fcc4f6f8bf312c1a83a7f44480b5f51d7fe90c110f0225b8dfeebd5acc65"
+    },
+    {
+      "path": "05-live/PRESENTER-VIEW.md",
+      "bytes": 735,
+      "sha256": "267cee3e473b8ac48b1a7f6e4aae38beaf740227d50776f37292f187f3e6c997"
+    },
+    {
+      "path": "05-live/REALTIME-SYNC.md",
+      "bytes": 1049,
+      "sha256": "cad71bccab6d60fff8ba49ac1772f48ddf2b50feb103a67d0341d48173908d49"
+    },
+    {
+      "path": "05-live/state.example.json",
+      "bytes": 378,
+      "sha256": "9b03f26ac0dc7b23a8659e67f6bd41840bbdf5a1dce9534cadd7beba5ce28336"
+    },
+    {
+      "path": "06-export/HTML-OFFLINE-EXPORT.md",
+      "bytes": 660,
+      "sha256": "6c910e38cf12472fcab9c740588cdb7b04bc63255802a3eb77b66c4e3859e37f"
+    },
+    {
+      "path": "06-export/MDX-IMPORT.md",
+      "bytes": 1059,
+      "sha256": "b4be839646762755838cea332d1de259584c6bb37e530e4bca76b0e713efc023"
+    },
+    {
+      "path": "06-export/PDF-EXPORT.md",
+      "bytes": 404,
+      "sha256": "af1c3c4f5bed2a7cf7252186e6d07af83a220f28f073effb958360412c7b6a6f"
+    },
+    {
+      "path": "06-export/POWERPOINT-EXPORT.md",
+      "bytes": 1952,
+      "sha256": "3c018c3a2ce26dd2a3dc5d5b8a08658a069263034339a5d8a08b6468ddb8cdc6"
+    },
+    {
+      "path": "06-export/RECORDING.md",
+      "bytes": 732,
+      "sha256": "9d39a90e4057b85ee77da8473443051f2aae5f93b3cdd466131de3a8de24a172"
+    },
+    {
+      "path": "07-mallar/README.md",
+      "bytes": 621,
+      "sha256": "945ff5850075a5143039afb74b477057fbf7bd0aefa165495c9f388b88be9918"
+    },
+    {
+      "path": "07-mallar/THEMES.json",
+      "bytes": 4041,
+      "sha256": "248634210694d40f9b4f25e128e2a458f99f148f772f1a66bbc1acf1f9124007"
+    },
+    {
+      "path": "07-mallar/scenes/ai-demo.json",
+      "bytes": 2831,
+      "sha256": "1b03a520ad6e72ad75b71991a31c7ae4a882829193f75a98a29846a437666315"
+    },
+    {
+      "path": "07-mallar/scenes/arshjul.json",
+      "bytes": 3845,
+      "sha256": "57026a760792dc3f8cf933b4d078e8ed8099319c3464f805c64e83f5dc1bf0cf"
+    },
+    {
+      "path": "07-mallar/scenes/avslut.json",
+      "bytes": 2115,
+      "sha256": "ef786e54348f8efe6605b7c2e37320cb9b73ed649da4cabb9dc3474061cdd8c1"
+    },
+    {
+      "path": "07-mallar/scenes/beslut.json",
+      "bytes": 3868,
+      "sha256": "b61e5a1be00781712a8e889d3cc386be2263701b88efba8d77eb7b01925cbf89"
+    },
+    {
+      "path": "07-mallar/scenes/citat.json",
+      "bytes": 2115,
+      "sha256": "cda475720cffeec50bd006934002e6b0f31d7b14904b8ef835fb675247fc3e9b"
+    },
+    {
+      "path": "07-mallar/scenes/dialog.json",
+      "bytes": 2773,
+      "sha256": "beb6f473b4c5660d6c0ee2ba04d37cd39ee2b3824e3ea5eb9dcb2b49ed409906"
+    },
+    {
+      "path": "07-mallar/scenes/dilemma.json",
+      "bytes": 2767,
+      "sha256": "1b1a47a8a72675ee6c4fca050a4459d4a1bc3bc76fa96e6f66eafd86d2457e2a"
+    },
+    {
+      "path": "07-mallar/scenes/ekosystem.json",
+      "bytes": 9113,
+      "sha256": "fb13f55ac9483b6e32bdc54036dc7646f2217c1cc7f32fbd1c8aab6bb4e16c50"
+    },
+    {
+      "path": "07-mallar/scenes/forskning.json",
+      "bytes": 2807,
+      "sha256": "601ce32050a867cdd4b5301340cf288d30b4bf096b71fcb6d1321a6ecddca02a"
+    },
+    {
+      "path": "07-mallar/scenes/fraga.json",
+      "bytes": 2093,
+      "sha256": "998d6c45e16380ff70783dcb4793bf6ae7142799a7ea86b60351b05f4784ee98"
+    },
+    {
+      "path": "07-mallar/scenes/handlingsplan.json",
+      "bytes": 2156,
+      "sha256": "6b5f48d34e4a0e9248335082502132b87099633a8c495f03e6bfd565ba685009"
+    },
+    {
+      "path": "07-mallar/scenes/hjul.json",
+      "bytes": 13066,
+      "sha256": "924451cc6bed6064903a23dde496e5f3000c114cce021631676a41b063c8e3fe"
+    },
+    {
+      "path": "07-mallar/scenes/journey.json",
+      "bytes": 7311,
+      "sha256": "599c21c92fbd6c5dd553c6055c14eab5697620116e5ab18b656c65cdc4a97ca5"
+    },
+    {
+      "path": "07-mallar/scenes/kapitel.json",
+      "bytes": 2027,
+      "sha256": "58f0e23e883a87055483ef8766c1244745d0ba4e478bff3ca6951b0d8266dd5c"
+    },
+    {
+      "path": "07-mallar/scenes/kompetens.json",
+      "bytes": 2168,
+      "sha256": "3e7cacdda02324f162ac2b2dc48167ee193567a97ac8279eba40053b8239c29f"
+    },
+    {
+      "path": "07-mallar/scenes/linje.json",
+      "bytes": 2273,
+      "sha256": "89302ab85416075532fe433cb48f8db4192b6cf36682faedd607185688c59ff6"
+    },
+    {
+      "path": "07-mallar/scenes/matris.json",
+      "bytes": 3842,
+      "sha256": "be6c41bd3fa9d48abec6903c782157c73c1117239f5ac484cd1decb9bb03dee0"
+    },
+    {
+      "path": "07-mallar/scenes/media.json",
+      "bytes": 2108,
+      "sha256": "9ede696203e0808524781ba9e7669a9ca0d6901822d6b0fd19b4d4d23308288c"
+    },
+    {
+      "path": "07-mallar/scenes/natverk.json",
+      "bytes": 9109,
+      "sha256": "c09a5b3dd269353791764ba0e27609a64c1aa7e6140cf4c5dc3ffe132866841c"
+    },
+    {
+      "path": "07-mallar/scenes/nyckeltal.json",
+      "bytes": 2067,
+      "sha256": "d81ddf291f7112d6f5ef4f07c8f00f038e3a3f4b80e9afae6ce54ba3a937201c"
+    },
+    {
+      "path": "07-mallar/scenes/orsak.json",
+      "bytes": 3863,
+      "sha256": "c97bcbe62520c8a737f11259a5de7e70095f38ba762d1ab35fa60967f1bf3f27"
+    },
+    {
+      "path": "07-mallar/scenes/oversikt.json",
+      "bytes": 2767,
+      "sha256": "1f8a78a330e611b8e07bc3ac44c3867eea67e9c2d8e3cf7a97c683b9020d5398"
+    },
+    {
+      "path": "07-mallar/scenes/ovning.json",
+      "bytes": 2156,
+      "sha256": "16b944b9400c3e3396e3fd74d3ce51e15cfa9068c518b0931ae394a861b48c4f"
+    },
+    {
+      "path": "07-mallar/scenes/pyramid.json",
+      "bytes": 3540,
+      "sha256": "dffd874eec6a775489d5389dd50aa832378e01fc7be236bc40ef91b79ed0c547"
+    },
+    {
+      "path": "07-mallar/scenes/radar.json",
+      "bytes": 2390,
+      "sha256": "5d0f30b1ebb254d9a537fc32d706d159f97d642b5974c705988abffc34589435"
+    },
+    {
+      "path": "07-mallar/scenes/reflektion.json",
+      "bytes": 2195,
+      "sha256": "dabe5dadb9d0f16b020922a8a360fea74516e715a800c6e2cc1591f024d5b36c"
+    },
+    {
+      "path": "07-mallar/scenes/scenario.json",
+      "bytes": 2773,
+      "sha256": "d58f41e032445ce221c844a1f8811da87e9648564a0ca15de1baf085a6657a94"
+    },
+    {
+      "path": "07-mallar/scenes/spiral.json",
+      "bytes": 6154,
+      "sha256": "b4920fa811eb37f9756d06248d3085101eb290903cacb08ff4c25a31d457d3e0"
+    },
+    {
+      "path": "07-mallar/scenes/stapel.json",
+      "bytes": 2288,
+      "sha256": "a84fb6351d373c6a5413eb91cfc060d23508ea55664404a591c2033e2dd312bc"
+    },
+    {
+      "path": "07-mallar/scenes/studentberattelse.json",
+      "bytes": 2853,
+      "sha256": "6c791950c119f27383660a6314037f19de584a9893fcc346270aae244c8baeec"
+    },
+    {
+      "path": "07-mallar/scenes/tabell.json",
+      "bytes": 1548,
+      "sha256": "63f4644be361b4f9bdc41ea3532dbdf98206de58cc8de81a01ba8b4469b00be9"
+    },
+    {
+      "path": "07-mallar/scenes/tidslinje.json",
+      "bytes": 6099,
+      "sha256": "2708c69e7db814521925e02f339aa500046f57da33ca9d74830df2c214cedde2"
+    },
+    {
+      "path": "07-mallar/scenes/titel.json",
+      "bytes": 2051,
+      "sha256": "c4e1a5194d419aef64ec5f13433f435eee54f37870269f5329931d1a588a8296"
+    },
+    {
+      "path": "07-mallar/scenes/trappa.json",
+      "bytes": 6141,
+      "sha256": "502516f145121843d20c8a646cff48912fbb94aede2b41d2d2b3c291b9709274"
+    },
+    {
+      "path": "07-mallar/scenes/varderingskort.json",
+      "bytes": 2212,
+      "sha256": "dd92d1bf7b7ad0cf8181933dccf9ff132c4362640d869dd36874354bd94def4c"
+    },
+    {
+      "path": "07-mallar/scenes/venn.json",
+      "bytes": 3112,
+      "sha256": "04245c1bf879d4476ca488b5c6d03c64378311062cea8be0dc39eafb4cec9a34"
+    },
+    {
+      "path": "07-mallar/svg/01-framtidsplan.svg",
+      "bytes": 2025,
+      "sha256": "8a025f350ea579f406d2def776e74ef4e87d5a4b793d550b67c2cbbf4ab620fc"
+    },
+    {
+      "path": "07-mallar/svg/02-journey.svg",
+      "bytes": 970,
+      "sha256": "204e6ae9ae1c741547ca93ab530cd09df5c7128e4a355c2cd0e36b604ba3acb3"
+    },
+    {
+      "path": "07-mallar/svg/03-venn.svg",
+      "bytes": 722,
+      "sha256": "6ab1c50e7b69d17bf03af0d341d4cf48eac672c3cb1b484851ed5f67cc07c782"
+    },
+    {
+      "path": "07-mallar/svg/04-spiral.svg",
+      "bytes": 4219,
+      "sha256": "6e896798707f5cf870cf2477a46cc1c4abe397c77478126fd28decbc3036a10a"
+    },
+    {
+      "path": "07-mallar/svg/05-ekosystem.svg",
+      "bytes": 1367,
+      "sha256": "32974e46cf72ec34c6bf64bcb8fadc4b9e00a80780550c994c33a4d98b175d5d"
+    },
+    {
+      "path": "07-mallar/svg/06-radar.svg",
+      "bytes": 2602,
+      "sha256": "b93776561b098f0104cfd7dd4baaaeb14fcdca45330eb832dd8d6e58c7a2f606"
+    },
+    {
+      "path": "08-test/DEPLOYMENT-CHECKLIST.md",
+      "bytes": 637,
+      "sha256": "ea66648f30ee1e7e65ac8385ff8e378784932d0ad4adfe59d479a5c8aafd8128"
+    },
+    {
+      "path": "08-test/SECURITY-CHECKLIST.md",
+      "bytes": 904,
+      "sha256": "e7957b6bbd12f8c2b535f300f2b06793a885e884c53d7a376a5c2578a3cbb3de"
+    },
+    {
+      "path": "08-test/TEST-PLAN.md",
+      "bytes": 1473,
+      "sha256": "53d81f696499657111209aceb0bacffecfa2fe5806a816fbc5c74064b759cdcf"
+    },
+    {
+      "path": "08-test/playwright/studio.spec.ts",
+      "bytes": 1924,
+      "sha256": "32e7a15d3d56a2791ffd50d6f2961a36c02ef38b7354d08cd66883edd4a0d3b9"
+    },
+    {
+      "path": "CODEX-MASTER-PROMPT.md",
+      "bytes": 7379,
+      "sha256": "89bf71e06447e6fb1cce9a4dc42dcb8a12b6715f0bfe33d41b553c89d5199dda"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2830,
+      "sha256": "e0e5088c16522aaead9bf52396b2d401f156a281d5577e795575a2bd3f1feaa8"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1615,
+      "sha256": "8b68716b03d52a5f8d3541bf9b3827579b1fa71419c72b0e48b9c8ddc18436df"
+    },
+    {
+      "path": "import/ORIGINAL-SHA256.txt",
+      "bytes": 96,
+      "sha256": "9894f14b365818235d61ddcac0edb49bea4ea5eb24b599c989c68c5be5cda1c9"
+    },
+    {
+      "path": "import/inventory.json",
+      "bytes": 1208,
+      "sha256": "cff647559b902e80f5530981b20cbed9ad0096dfb66a5a250eedcae736eea9a8"
+    },
+    {
+      "path": "import/min-studentresa.original.html",
+      "bytes": 1136961,
+      "sha256": "90bfcf243f7e9b97871122f75305504d50d15a32fb7ac68a80027171608448c5"
+    },
+    {
+      "path": "import/min-studentresa.payload.json",
+      "bytes": 324401,
+      "sha256": "29005ac81fbec93389c40cfa754784b6f846a0596a80ed177f618bf03020460f"
+    },
+    {
+      "path": "import/slide-index.json",
+      "bytes": 10471,
+      "sha256": "6835282d789838dd6eec4def827ed969622f8feab279bf1122f648721f5f2a1c"
+    }
+  ]
+}

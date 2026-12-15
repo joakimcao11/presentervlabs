@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-pyramid",
+  "title": "Förutsättningar för deltagande",
+  "templateId": "pyramid",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 100,
+      "y": 80,
+      "w": 1400,
+      "h": 120,
+      "visible": true,
+      "text": "Förutsättningar för deltagande",
+      "fill": "text",
+      "fontSize": 64
+    },
+    {
+      "id": "base",
+      "kind": "path",
+      "x": 390,
+      "y": 450,
+      "w": 820,
+      "h": 280,
+      "visible": false,
+      "path": "M0 280 L410 0 L820 280 Z",
+      "fill": "surface"
+    },
+    {
+      "id": "upper",
+      "kind": "path",
+      "x": 600,
+      "y": 250,
+      "w": 400,
+      "h": 260,
+      "visible": false,
+      "path": "M0 260 L200 0 L400 260 Z",
+      "fill": "accent2"
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 500,
+      "y": 610,
+      "w": 600,
+      "h": 90,
+      "visible": false,
+      "text": "Tillgänglig undervisning och trygghet",
+      "fill": "text",
+      "fontSize": 34
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 610,
+      "y": 390,
+      "w": 380,
+      "h": 110,
+      "visible": false,
+      "text": "Möjlighet att delta och utvecklas",
+      "fill": "text",
+      "fontSize": 30
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa base",
+      "patches": [
+        {
+          "objectId": "base",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "base",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa upper",
+      "patches": [
+        {
+          "objectId": "upper",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "upper",
+          "effect": "line-draw",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-3",
+      "label": "Visa Tillgänglig undervisning och trygghet",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-4",
+      "label": "Visa Möjlighet att delta och utvecklas",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Illustrativ nivåmodell, ingen universell hierarki."
+    }
+  ],
+  "notes": "Illustrativ nivåmodell, ingen universell hierarki.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

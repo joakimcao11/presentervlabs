@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "ex-avslut",
+  "title": "Ett gemensamt pedagogiskt uppdrag",
+  "templateId": "avslut",
+  "themeId": "vagledarlabbet",
+  "width": 1600,
+  "height": 900,
+  "objects": [
+    {
+      "id": "title",
+      "kind": "text",
+      "x": 120,
+      "y": 150,
+      "w": 1360,
+      "h": 190,
+      "visible": true,
+      "text": "Ett gemensamt pedagogiskt uppdrag",
+      "fill": "text",
+      "fontSize": 80
+    },
+    {
+      "id": "a",
+      "kind": "text",
+      "x": 120,
+      "y": 390,
+      "w": 1300,
+      "h": 150,
+      "visible": false,
+      "text": "Studenten utvecklas i ett sammanhang",
+      "fill": "accent",
+      "fontSize": 52
+    },
+    {
+      "id": "b",
+      "kind": "text",
+      "x": 120,
+      "y": 620,
+      "w": 1300,
+      "h": 100,
+      "visible": false,
+      "text": "Vad kan vi förändra tillsammans?",
+      "fill": "muted",
+      "fontSize": 34
+    }
+  ],
+  "steps": [
+    {
+      "id": "klick-1",
+      "label": "Visa Studenten utvecklas i ett sammanhang",
+      "patches": [
+        {
+          "objectId": "a",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "a",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Ge publiken tid att läsa eller följa modellen."
+    },
+    {
+      "id": "klick-2",
+      "label": "Visa Vad kan vi förändra tillsammans?",
+      "patches": [
+        {
+          "objectId": "b",
+          "set": {
+            "visible": true
+          }
+        }
+      ],
+      "animations": [
+        {
+          "objectId": "b",
+          "effect": "word-reveal",
+          "durationMs": 450,
+          "delayMs": 0,
+          "trigger": "on-click",
+          "easing": "ease-out"
+        }
+      ],
+      "notes": "Återknyt till inledningen och nästa handling."
+    }
+  ],
+  "notes": "Återknyt till inledningen och nästa handling.",
+  "visibility": "visible",
+  "transition": "fade",
+  "sources": []
+}

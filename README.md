@@ -32,6 +32,12 @@ npm run dev
 
 Publiken kan ansluta med en kod och svara från mobilen, med frågor, quiz och reflektioner. Det kräver en egen databas i Supabase. Kör migreringarna i `presenter/supabase/migrations` (se `presenter/supabase/README.md`) och fyll i `presenter/.env.local` enligt `presenter/.env.example`.
 
+### Presentation Studio 2.0 (Preview-arbete)
+
+Den nya molnvyn finns på `/studio-cloud` och är avstängd tills ett separat Supabase-projekt har konfigurerats. SQL-migrationen `presenter/supabase/migrations/0004_studio_core.sql` är additiv och ska först köras i staging. Aktivera `STUDIO_FEATURE_CLOUD` och `STUDIO_FEATURE_LIVE` endast i den miljö där migrationen och Auth-inställningarna har verifierats. Den gamla filbaserade redigeringen och publikläget ligger kvar.
+
+Se [implementationsstatus](docs/studio-2.0/IMPLEMENTATION-STATUS.md) för vad som är byggt, testat och kvarstår.
+
 ## Bygg med en agent
 
 Öppna mappen i Claude Code, Codex eller ett annat verktyg som läser `AGENTS.md`, och beskriv föreläsningen du vill ha. Agenten följer arbetsgången planera → bygga → granska:
